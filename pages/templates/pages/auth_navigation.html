@@ -1,0 +1,65 @@
+{% load i18n %}
+
+<div class="auth-navigation">
+
+    {# Authenticated user / Авторизованный пользователь #}
+    {% if user.is_authenticated %}
+
+        <details class="account-menu">
+
+            <summary class="account-avatar"
+                     aria-label="{% translate 'My Account' %}">
+
+                <svg viewBox="0 0 48 48" aria-hidden="true">
+                    <g fill="currentColor">
+                        <path d="M13 17L17 7Q24 11 31 7L35 17Z"/>
+                        <ellipse cx="24" cy="18" rx="19" ry="4"/>
+                        <path d="M16 23H32L30 30L24 34L18 30Z"/>
+                        <path d="M7 43L12 34L19 32L24 39L29 32L36 34L41 43Z"/>
+                    </g>
+
+                    <path fill="#211814"
+                          d="M15 14H33V17H15ZM17 23H31V26H17ZM21 34L24 37L27 34L26 43H22Z"/>
+                </svg>
+
+            </summary>
+
+            <div class="account-dropdown">
+
+                <div class="account-name">
+                    {{ user.username }}
+                </div>
+
+                {# Secure logout / Безопасный выход #}
+                <form method="post" action="{% url 'account_logout' %}">
+                    {% csrf_token %}
+
+                    <button type="submit" class="account-logout">
+                        {% translate "Sign Out" %}
+                    </button>
+                </form>
+
+            </div>
+
+        </details>
+
+    {% else %}
+
+        {# Guest navigation / Навигация для гостей #}
+        {% if request.resolver_match.url_name != 'account_signup' and request.resolver_match.url_name != 'account_login' %}
+
+            <a href="{% url 'account_signup' %}" class="nav-register">
+                {% translate "Register" %}
+            </a>
+
+            <a href="{% url 'account_login' %}" class="nav-signin">
+                {% translate "Sign In" %}
+            </a>
+
+        {% endif %}
+
+    {% endif %}
+
+    {% include 'pages/language_switcher.html' %}
+
+</div>

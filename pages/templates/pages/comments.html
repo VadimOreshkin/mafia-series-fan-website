@@ -1,0 +1,143 @@
+{% load static i18n %}
+
+<section class="comments-section"
+         data-delete-url="{% url 'delete_comment' 0 %}"
+         data-edit-url="{% url 'edit_comment' 0 %}"
+         data-no-comments="{% translate 'No comments yet.' %}"
+         data-reply="{% translate 'Reply' %}"
+         data-edit="{% translate 'Edit' %}"
+         data-delete="{% translate 'Delete' %}"
+         data-cancel="{% translate 'Cancel' %}"
+         data-save="{% translate 'Save' %}"
+         data-write-reply="{% translate 'Write a reply...' %}"
+         data-post-reply="{% translate 'Post reply' %}"
+         data-post-error="{% translate 'Could not post comment.' %}"
+         data-reply-error="{% translate 'Could not post reply.' %}"
+         data-delete-error="{% translate 'Could not delete comment.' %}"
+         data-edit-error="{% translate 'Could not edit comment.' %}"
+         data-confirm-delete="{% translate 'Delete this comment?' %}"
+         data-confirm-delete-replies="{% translate 'Delete this comment and all its replies?' %}">
+
+    <h2 class="discussion-title">
+        {% translate "Discussion" %}
+    </h2>
+
+    <p class="discussion-subtitle">
+        {% translate "Share your thoughts about the game" %}
+    </p>
+
+    <h3 class="comments-heading">
+        {% translate "Comments" %} (<span id="comments-count">0</span>)
+    </h3>
+
+    {# Comment form / Форма комментария #}
+    {% if user.is_authenticated %}
+        <form id="comment-form"
+              action="{% url 'add_comment' game.slug %}"
+              method="post">
+
+            {% csrf_token %}
+
+            <div class="comment-input-avatar"></div>
+
+            <div class="comment-input-body">
+
+                <textarea name="text"
+                          rows="1"
+                          maxlength="2000"
+                          placeholder="{% translate 'Leave a comment...' %}"
+                          required></textarea>
+
+                <div class="comment-form-actions">
+
+                    <button type="button" class="cancel-comment">
+                        {% translate "Cancel" %}
+                    </button>
+
+                    <button type="submit">
+                        {% translate "Post comment" %}
+                    </button>
+
+                </div>
+
+            </div>
+
+        </form>
+    {% else %}
+        <p>
+            {% url 'account_login' as login_url %}
+            {% blocktranslate trimmed %}
+                <a href="{{ login_url }}">Sign in</a> to leave a comment.
+            {% endblocktranslate %}
+        </p>
+    {% endif %}
+
+
+    {# Comments and replies / Комментарии и ответы #}
+    <div id="comments-list">
+
+        {% for comment in comments %}
+            <div class="comment-item"
+                 data-id="{{ comment.pk }}">
+
+                <p>{{ comment.user.username }}</p>
+                <p class="comment-text">{{ comment.text }}</p>
+                <p>{{ comment.created_at }}</p>
+
+                {% if user.is_authenticated %}
+                    <button type="button" class="reply-comment">
+                        {% translate "Reply" %}
+                    </button>
+                {% endif %}
+
+                {% if user == comment.user %}
+                    <button type="button" class="edit-comment"
+                            data-url="{% url 'edit_comment' comment.pk %}">
+                        {% translate "Edit" %}
+                    </button>
+
+                    <button type="button" class="delete-comment"
+                            data-url="{% url 'delete_comment' comment.pk %}">
+                        {% translate "Delete" %}
+                    </button>
+                {% endif %}
+
+                <div class="comment-replies">
+
+                    {% for reply in comment.replies.all %}
+                        <div class="comment-item"
+                             data-id="{{ reply.pk }}">
+
+                            <p>{{ reply.user.username }}</p>
+                            <p class="comment-text">{{ reply.text }}</p>
+                            <p>{{ reply.created_at }}</p>
+
+                            {% if user == reply.user %}
+                                <button type="button" class="edit-comment"
+                                        data-url="{% url 'edit_comment' reply.pk %}">
+                                    {% translate "Edit" %}
+                                </button>
+
+                                <button type="button" class="delete-comment"
+                                        data-url="{% url 'delete_comment' reply.pk %}">
+                                    {% translate "Delete" %}
+                                </button>
+                            {% endif %}
+
+                        </div>
+                    {% endfor %}
+
+                </div>
+            </div>
+
+        {% empty %}
+            <p id="no-comments">
+                {% translate "No comments yet." %}
+            </p>
+        {% endfor %}
+
+    </div>
+
+</section>
+
+<script src="{% static 'pages/js/comments.js' %}" defer></script>

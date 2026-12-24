@@ -1,0 +1,52 @@
+{% extends 'pages/base.html' %}
+{% load i18n %}
+
+{% block title %}
+    {% translate "Verify Your Email" %}
+{% endblock %}
+
+{% block content %}
+
+<main class="auth-page">
+
+    <div class="auth-container">
+
+        {# Email icon / Иконка электронной почты #}
+        <div class="verification-icon">
+
+            <svg viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.2"
+                 aria-hidden="true">
+
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m2 6 10 7L22 6"/>
+
+            </svg>
+
+        </div>
+
+        {# Email verification instructions / Инструкция по подтверждению почты #}
+        <h1>{% translate "Verify Your Email" %}</h1>
+
+        <p class="verification-text">
+            {% translate "We have sent you a confirmation email. Follow the link in your email to activate your account." %}
+        </p>
+
+        <p class="verification-hint">
+            {% translate "Can't find the email? Please check your spam folder." %}
+        </p>
+
+        <div class="auth-divider"></div>
+
+        <a href="{% url 'home' %}"
+           class="auth-submit verification-button">
+            {% translate "Back to Home" %}
+        </a>
+
+    </div>
+
+</main>
+
+{% endblock %}

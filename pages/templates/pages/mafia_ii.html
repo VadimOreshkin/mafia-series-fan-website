@@ -1,0 +1,888 @@
+{% extends 'pages/base.html' %}
+{% load static i18n %}
+
+{% block title %}{% translate "Mafia II Classic Fan Website" %}{% endblock %}
+
+{% block content %}
+
+<div class="game-page">
+
+    <h1>Mafia II Classic</h1>
+    <p class="game-meta">2010 · 2K Czech</p>
+    {% include 'pages/rating.html' %}
+
+    <figure class="banner-frame">
+        <div class="banner-image">
+            <img class="game-banner"
+                 src="{% static 'pages/images/mafia_ii/banner.jpg' %}"
+                 alt="{% translate "Empire Bay in Mafia II" %}">
+        </div>
+        <figcaption>{% translate "Empire Bay, 1940s–1950s" %}</figcaption>
+    </figure>
+
+    <section class="game-intro">
+        <div class="ornament">◆</div>
+
+        <p class="game-description">
+            {% translate "Set in the fictional American city of Empire Bay, Mafia II follows Vito Scaletta, a young Sicilian immigrant who becomes involved in organized crime alongside his childhood friend Joe Barbaro. Against the backdrop of the 1940s and 1950s, the game explores friendship, ambition, loyalty and the price of pursuing the American Dream." %}
+        </p>
+
+        <div class="ornament">◆</div>
+    </section>
+
+
+    <!-- CHARACTER DOSSIERS -->
+
+    <section class="character-section">
+
+        <h2>{% translate "Character Dossiers" %}</h2>
+
+        <p class="archive-subtitle">
+            {% translate "Empire Bay Police Department · Classified Archives" %}
+        </p>
+
+        <div class="dossiers dossiers-eight">
+
+
+            <!-- VITO SCALETTA -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% translate "CASE FILE № 001" %}</span>
+                    <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_ii/Vito.jpg' %}"
+                         alt="{% translate "Vito Scaletta" %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% translate "Vito Scaletta" %}</h3>
+
+                        <p><strong>{% translate "Origin:" %}</strong> {% translate "Sicily, Italy" %}</p>
+                        <p><strong>{% translate "Occupation:" %}</strong> {% translate "Mobster" %}</p>
+                        <p><strong>{% translate "Affiliation:" %}</strong> {% translate "Falcone family" %}</p>
+                        <p><strong>{% translate "Role:" %}</strong> {% translate "Protagonist" %}</p>
+
+                        <span class="dossier-status">
+                            {% translate "● SUBJECT UNDER INVESTIGATION" %}
+                        </span>
+
+                    </div>
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% translate "Personal History" %}</h4>
+
+                    <p>
+                        {% translate "Vito immigrated to America as a child. After serving in the U.S. Army during World War II, he returns to Empire Bay and enters organized crime with Joe." %}
+                    </p>
+
+                    <h4>{% translate "Known Associates" %}</h4>
+
+                    <p class="character-quote">
+                        {% translate "Joe Barbaro, Henry Tomasino, Leo Galante." %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% translate "E.B.P.D. — ARCHIVE DIVISION" %}</span>
+                    <span>{% translate "FILE 001" %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- JOE BARBARO -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% translate "CASE FILE № 002" %}</span>
+                    <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_ii/Joe.jpg' %}"
+                         alt="{% translate "Joe Barbaro" %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% translate "Joe Barbaro" %}</h3>
+
+                        <p><strong>{% translate "Alias:" %}</strong> {% translate "Joey" %}</p>
+                        <p><strong>{% translate "Occupation:" %}</strong> {% translate "Mobster" %}</p>
+                        <p><strong>{% translate "Affiliation:" %}</strong> {% translate "Falcone family" %}</p>
+                        <p><strong>{% translate "Role:" %}</strong> {% translate "Vito's closest friend" %}</p>
+
+                        <span class="dossier-status">
+                            {% translate "● SUBJECT UNDER INVESTIGATION" %}
+                        </span>
+
+                    </div>
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% translate "Personal History" %}</h4>
+
+                    <p>
+                        {% translate "Joe and Vito grew up together in Empire Bay. Their involvement in petty crime eventually developed into a career within the city's criminal organizations." %}
+                    </p>
+
+                    <h4>{% translate "Known Associates" %}</h4>
+
+                    <p class="character-quote">
+                        {% translate "Vito Scaletta, Henry Tomasino, Marty Santorelli." %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% translate "E.B.P.D. — ARCHIVE DIVISION" %}</span>
+                    <span>{% translate "FILE 002" %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- HENRY TOMASINO -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% translate "CASE FILE № 003" %}</span>
+                    <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_ii/Henry.jpg' %}"
+                         alt="{% translate "Henry Tomasino" %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% translate "Henry Tomasino" %}</h3>
+
+                        <p><strong>{% translate "Origin:" %}</strong> {% translate "Sicily, Italy" %}</p>
+                        <p><strong>{% translate "Occupation:" %}</strong> {% translate "Mobster" %}</p>
+                        <p><strong>{% translate "Affiliation:" %}</strong> {% translate "Clemente / Falcone" %}</p>
+                        <p><strong>{% translate "Role:" %}</strong> {% translate "Criminal associate" %}</p>
+
+                        <span class="dossier-status">
+                            {% translate "● SUBJECT UNDER INVESTIGATION" %}
+                        </span>
+
+                    </div>
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% translate "Personal History" %}</h4>
+
+                    <p>
+                        {% translate "Henry arrived in America in 1931 and received protection from Alberto Clemente. He later works alongside Vito and Joe and joins the Falcone organization." %}
+                    </p>
+
+                    <h4>{% translate "Known Associates" %}</h4>
+
+                    <p class="character-quote">
+                        {% translate "Alberto Clemente, Vito Scaletta, Joe Barbaro." %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% translate "E.B.P.D. — ARCHIVE DIVISION" %}</span>
+                    <span>{% translate "FILE 003" %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- LEO GALANTE -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% translate "CASE FILE № 004" %}</span>
+                    <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_ii/Leo.jpg' %}"
+                         alt="{% translate "Leo Galante" %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% translate "Leo Galante" %}</h3>
+
+                        <p><strong>{% translate "Occupation:" %}</strong> {% translate "Consigliere" %}</p>
+                        <p><strong>{% translate "Affiliation:" %}</strong> {% translate "Vinci family" %}</p>
+                        <p><strong>{% translate "Associate:" %}</strong> {% translate "Frank Vinci" %}</p>
+                        <p><strong>{% translate "Role:" %}</strong> {% translate "Vito's mentor" %}</p>
+
+                        <span class="dossier-status">
+                            {% translate "● HIGH-PRIORITY SUBJECT" %}
+                        </span>
+
+                    </div>
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% translate "Personal History" %}</h4>
+
+                    <p>
+                        {% translate "A founding figure of the Vinci organization, Leo serves as Frank Vinci's adviser. He meets Vito in prison and becomes an influential figure in his life." %}
+                    </p>
+
+                    <h4>{% translate "Known Associates" %}</h4>
+
+                    <p class="character-quote">
+                        {% translate "Frank Vinci, Vito Scaletta." %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% translate "E.B.P.D. — ARCHIVE DIVISION" %}</span>
+                    <span>{% translate "FILE 004" %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- CARLO FALCONE -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% translate "CASE FILE № 005" %}</span>
+                    <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_ii/Carlo.jpg' %}"
+                         alt="{% translate "Carlo Falcone" %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% translate "Carlo Falcone" %}</h3>
+
+                        <p><strong>{% translate "Occupation:" %}</strong> {% translate "Crime boss" %}</p>
+                        <p><strong>{% translate "Affiliation:" %}</strong> {% translate "Falcone family" %}</p>
+                        <p><strong>{% translate "Underboss:" %}</strong> {% translate "Eddie Scarpa" %}</p>
+                        <p><strong>{% translate "Role:" %}</strong> {% translate "Main antagonist" %}</p>
+
+                        <span class="dossier-status">
+                            {% translate "● HIGH-PRIORITY SUBJECT" %}
+                        </span>
+
+                    </div>
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% translate "Personal History" %}</h4>
+
+                    <p>
+                        {% translate "Formerly a member of the Moretti family, Carlo rose to power following the Vinci–Moretti conflict. His organization later recruits Vito and Joe." %}
+                    </p>
+
+                    <h4>{% translate "Known Associates" %}</h4>
+
+                    <p class="character-quote">
+                        {% translate "Eddie Scarpa, Vito Scaletta, Joe Barbaro." %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% translate "E.B.P.D. — ARCHIVE DIVISION" %}</span>
+                    <span>{% translate "FILE 005" %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- EDDIE SCARPA -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% translate "CASE FILE № 006" %}</span>
+                    <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_ii/Eddie.jpg' %}"
+                         alt="{% translate "Eddie Scarpa" %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% translate "Eddie Scarpa" %}</h3>
+
+                        <p><strong>{% translate "Occupation:" %}</strong> {% translate "Underboss" %}</p>
+                        <p><strong>{% translate "Affiliation:" %}</strong> {% translate "Falcone family" %}</p>
+                        <p><strong>{% translate "Superior:" %}</strong> {% translate "Carlo Falcone" %}</p>
+                        <p><strong>{% translate "Location:" %}</strong> {% translate "The Maltese Falcon" %}</p>
+
+                        <span class="dossier-status">
+                            {% translate "● HIGH-PRIORITY SUBJECT" %}
+                        </span>
+
+                    </div>
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% translate "Personal History" %}</h4>
+
+                    <p>
+                        {% translate "Eddie worked with Carlo during Prohibition. As a senior member of the Falcone family, he oversees criminal business and assigns jobs to Vito and Joe." %}
+                    </p>
+
+                    <h4>{% translate "Known Associates" %}</h4>
+
+                    <p class="character-quote">
+                        {% translate "Carlo Falcone, Joe Barbaro, Vito Scaletta." %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% translate "E.B.P.D. — ARCHIVE DIVISION" %}</span>
+                    <span>{% translate "FILE 006" %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- ALBERTO CLEMENTE -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% translate "CASE FILE № 007" %}</span>
+                    <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_ii/Alberto.jpg' %}"
+                         alt="{% translate "Alberto Clemente" %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% translate "Alberto Clemente" %}</h3>
+
+                        <p><strong>{% translate "Occupation:" %}</strong> {% translate "Crime boss" %}</p>
+                        <p><strong>{% translate "Affiliation:" %}</strong> {% translate "Clemente family" %}</p>
+                        <p><strong>{% translate "Associate:" %}</strong> {% translate "Henry Tomasino" %}</p>
+                        <p><strong>{% translate "Role:" %}</strong> {% translate "Rival crime boss" %}</p>
+
+                        <span class="dossier-status">
+                            {% translate "● HIGH-PRIORITY SUBJECT" %}
+                        </span>
+
+                    </div>
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% translate "Personal History" %}</h4>
+
+                    <p>
+                        {% translate "Clemente established himself in Empire Bay through the illegal liquor trade during Prohibition. His criminal organization is one of the city's three major Mafia families." %}
+                    </p>
+
+                    <h4>{% translate "Known Associates" %}</h4>
+
+                    <p class="character-quote">
+                        {% translate "Henry Tomasino, Luca Gurino." %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% translate "E.B.P.D. — ARCHIVE DIVISION" %}</span>
+                    <span>{% translate "FILE 007" %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- FRANK VINCI -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% translate "CASE FILE № 008" %}</span>
+                    <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_ii/Vinci.jpg' %}"
+                         alt="{% translate "Frank Vinci" %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% translate "Frank Vinci" %}</h3>
+
+                        <p><strong>{% translate "Occupation:" %}</strong> {% translate "Crime boss" %}</p>
+                        <p><strong>{% translate "Affiliation:" %}</strong> {% translate "Vinci family" %}</p>
+                        <p><strong>{% translate "Adviser:" %}</strong> {% translate "Leo Galante" %}</p>
+                        <p><strong>{% translate "Role:" %}</strong> {% translate "Family leader" %}</p>
+
+                        <span class="dossier-status">
+                            {% translate "● HIGH-PRIORITY SUBJECT" %}
+                        </span>
+
+                    </div>
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% translate "Personal History" %}</h4>
+
+                    <p>
+                        {% translate "Together with Leo Galante, Frank established the Vinci crime family. Their organization gained influence through its control of the Southport docks and criminal enterprises." %}
+                    </p>
+
+                    <h4>{% translate "Known Associates" %}</h4>
+
+                    <p class="character-quote">
+                        {% translate "Leo Galante, Derek Pappalardo." %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% translate "E.B.P.D. — ARCHIVE DIVISION" %}</span>
+                    <span>{% translate "FILE 008" %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- DEREK PAPPALARDO -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% translate "CASE FILE № 009" %}</span>
+                    <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_ii/Derek.jpg' %}"
+                         alt="{% translate "Derek Pappalardo" %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% translate "Derek Pappalardo" %}</h3>
+
+                        <p><strong>{% translate "Full name:" %}</strong> {% translate "Federico Pappalardo" %}</p>
+                        <p><strong>{% translate "Occupation:" %}</strong> {% translate "Union leader" %}</p>
+                        <p><strong>{% translate "Affiliation:" %}</strong> {% translate "Vinci family" %}</p>
+                        <p><strong>{% translate "Location:" %}</strong> {% translate "Southport docks" %}</p>
+
+                        <span class="dossier-status">
+                            {% translate "● SUBJECT UNDER INVESTIGATION" %}
+                        </span>
+
+                    </div>
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% translate "Personal History" %}</h4>
+
+                    <p>
+                        {% translate "A capo in the Vinci organization, Derek controls the local dockworkers' union. He previously employed Vito's father and later offers work to Vito himself." %}
+                    </p>
+
+                    <h4>{% translate "Known Associates" %}</h4>
+
+                    <p class="character-quote">
+                        {% translate "Frank Vinci, Steve Coyne." %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% translate "E.B.P.D. — ARCHIVE DIVISION" %}</span>
+                    <span>{% translate "FILE 009" %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- STEVE COYNE -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% translate "CASE FILE № 010" %}</span>
+                    <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_ii/Steve.jpg' %}"
+                         alt="{% translate "Steve Coyne" %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% translate "Steve Coyne" %}</h3>
+
+                        <p><strong>{% translate "Full name:" %}</strong> {% translate "Stephen Coyne" %}</p>
+                        <p><strong>{% translate "Occupation:" %}</strong> {% translate "Enforcer" %}</p>
+                        <p><strong>{% translate "Affiliation:" %}</strong> {% translate "Vinci family" %}</p>
+                        <p><strong>{% translate "Superior:" %}</strong> {% translate "Derek Pappalardo" %}</p>
+
+                        <span class="dossier-status">
+                            {% translate "● SUBJECT UNDER INVESTIGATION" %}
+                        </span>
+
+                    </div>
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% translate "Personal History" %}</h4>
+
+                    <p>
+                        {% translate "Steve became associated with Derek while serving time in prison. After his release, he continued working for Derek as an enforcer at the docks." %}
+                    </p>
+
+                    <h4>{% translate "Known Associates" %}</h4>
+
+                    <p class="character-quote">
+                        {% translate "Derek Pappalardo." %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% translate "E.B.P.D. — ARCHIVE DIVISION" %}</span>
+                    <span>{% translate "FILE 010" %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- MARTY SANTORELLI -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% translate "CASE FILE № 011" %}</span>
+                    <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_ii/Marty.jpg' %}"
+                         alt="{% translate "Marty Santorelli" %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% translate "Marty Santorelli" %}</h3>
+
+                        <p><strong>{% translate "Full name:" %}</strong> {% translate "Martin Santorelli" %}</p>
+                        <p><strong>{% translate "Born:" %}</strong> 1933</p>
+                        <p><strong>{% translate "Occupation:" %}</strong> {% translate "Taxi driver" %}</p>
+                        <p><strong>{% translate "Role:" %}</strong> {% translate "Joe's young associate" %}</p>
+
+                        <span class="dossier-status">
+                            {% translate "● KNOWN ASSOCIATE" %}
+                        </span>
+
+                    </div>
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% translate "Personal History" %}</h4>
+
+                    <p>
+                        {% translate "A young Empire Bay resident who admires Joe Barbaro and dreams of becoming a gangster. Marty performs errands for Joe and eventually becomes involved in more dangerous work." %}
+                    </p>
+
+                    <h4>{% translate "Known Associates" %}</h4>
+
+                    <p class="character-quote">
+                        {% translate "Joe Barbaro, Vito Scaletta." %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% translate "E.B.P.D. — ARCHIVE DIVISION" %}</span>
+                    <span>{% translate "FILE 011" %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- FRANCESCA SCALETTA -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% translate "CASE FILE № 012" %}</span>
+                    <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_ii/Francesca.jpg' %}"
+                         alt="{% translate "Francesca Scaletta" %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% translate "Francesca Scaletta" %}</h3>
+
+                        <p><strong>{% translate "Alias:" %}</strong> {% translate "Frankie" %}</p>
+                        <p><strong>{% translate "Occupation:" %}</strong> {% translate "Bookkeeper" %}</p>
+                        <p><strong>{% translate "Employer:" %}</strong> {% translate "Trago Oil Co." %}</p>
+                        <p><strong>{% translate "Role:" %}</strong> {% translate "Vito's older sister" %}</p>
+
+                        <span class="dossier-status civilian">
+                            {% translate "● CIVILIAN" %}
+                        </span>
+
+                    </div>
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% translate "Personal History" %}</h4>
+
+                    <p>
+                        {% translate "Francesca supports her mother through her bookkeeping job. She has long tried to encourage Vito to abandon crime and pursue an honest life." %}
+                    </p>
+
+                    <h4>{% translate "Family Connections" %}</h4>
+
+                    <p class="character-quote">
+                        {% translate "Vito, Maria and Antonio Scaletta." %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% translate "E.B.P.D. — ARCHIVE DIVISION" %}</span>
+                    <span>{% translate "FILE 012" %}</span>
+                </div>
+
+            </article>
+
+        </div>
+
+        <div class="history-sources">
+
+            <span>{% translate "Character biography sources:" %}</span>
+
+            <a href="https://mafia.wiki.gg/wiki/Mafia_II_Family_Album"
+               target="_blank"
+               rel="noopener noreferrer">
+                {% translate "Mafia II Family Album" %} ↗
+            </a>
+
+            <a href="https://downloads.2kgames.com/mafia2/manual/MII_PC_extended_manual.pdf"
+               target="_blank"
+               rel="noopener noreferrer">
+                {% translate "Official Game Manual" %} ↗
+            </a>
+
+            <a href="https://mafia.wiki.gg/wiki/Characters_in_Mafia_II"
+               target="_blank"
+               rel="noopener noreferrer">
+                {% translate "Character Archive" %} ↗
+            </a>
+
+        </div>
+
+        <div class="ornament archive-end">◆</div>
+
+    </section>
+
+
+    <!-- DEVELOPMENT HISTORY -->
+
+    <section class="game-history">
+
+        <h2>{% translate "Behind the Game" %}</h2>
+
+        <p class="section-subtitle">
+            {% translate "The making of Empire Bay" %}
+        </p>
+
+        <article class="history-article">
+
+            <h3>{% translate "The Long Road to Mafia II" %}</h3>
+
+            <p>
+                {% translate "The development of Mafia II began long before its release in August 2010. According to the development team's postmortem, work on the screenplay started in 2003, followed by pre-production in 2004." %}
+            </p>
+
+            <p>
+                {% translate "In 2005, the developers decided to target the next generation of consoles. The studio was acquired by 2K in 2008, and the project entered full production in 2009." %}
+            </p>
+
+            <h3>{% translate "Creating Empire Bay" %}</h3>
+
+            <p>
+                {% translate "The developers paid particular attention to the atmosphere of mid-century America. Architecture, interiors, vehicles and period music helped establish the identity of Empire Bay." %}
+            </p>
+
+            <p>
+                {% translate "The technical team also developed systems that allowed players to move between streets and interiors with fewer interruptions, supporting the game's cinematic presentation." %}
+            </p>
+
+            <h3>{% translate "A Cinematic Approach to Storytelling" %}</h3>
+
+            <p>
+                {% translate "In a 2010 interview, producers Alex Cox and Jarek Kolar discussed the importance of believable character motivations and the gradual progression of Vito's criminal career." %}
+            </p>
+
+            <p>
+                {% translate "Their ambition was to create an experience comparable to a gangster film, where the characters and their decisions formed the foundation of the narrative." %}
+            </p>
+
+            <div class="history-sources">
+
+                <span>{% translate "Development sources:" %}</span>
+
+                <a href="https://www.denofgeek.com/games/mafia-ii-an-interview-with-2k-czech/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    {% translate "2K Czech Interview (2010)" %} ↗
+                </a>
+
+                <a href="https://ubm-twvideo01.s3.amazonaws.com/o1/vault/gdceurope2012/Presentations/jarek_kolar_track_mafia2postmortem.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    {% translate "Mafia II Development Postmortem" %} ↗
+                </a>
+
+                <a href="https://www.youtube.com/watch?v=MntiYcrCIb8"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    {% translate "Behind the Scenes: The World of Mafia II" %} ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PERSONAL REVIEW -->
+
+        <article class="history-article personal-review">
+
+            <h3>{% translate "My Personal Experience" %}</h3>
+
+            <p>
+                {% translate "My history with Mafia II goes all the way back to my childhood. It is my favorite video game of all time, and replaying it every December has become a personal tradition. I have completed the game at least fifteen times." %}
+            </p>
+
+            <p>
+                {% translate "Mafia II is far from perfect. It has numerous bugs, technical issues, an often empty city, plenty of cut content, and limited open-world freedom. Yet its exceptionally well-written characters, powerful story and unforgettable atmosphere make it a game I always feel drawn back to." %}
+            </p>
+
+            <p>
+                {% translate "The music, the snowy streets of Empire Bay, and the atmosphere of that era — to me, it is a true work of art in the video game industry." %}
+            </p>
+
+            <p>
+                {% translate "An entire page would not be enough to describe what this game means to me. Some experiences simply cannot be explained in words. Mafia II is a game you should play and experience for yourself." %}
+            </p>
+
+            <div class="bug-section">
+
+                <h3>{% translate "When Mafia Goes Wrong" %}</h3>
+
+                <p class="bug-subtitle">
+                    {% translate "One of my favorite glitches involves a shop where you can fall through the map. I particularly enjoy using this glitch to accumulate driving distance in the DLC." %}
+                </p>
+
+                <figure class="bug-screenshot">
+
+                    <img src="{% static 'pages/images/mafia_ii/bug1.jpg' %}"
+                         alt="{% translate "Mafia II glitch" %}">
+
+                    <figcaption>
+                        {% translate "The unexpected side of Empire Bay" %}
+                    </figcaption>
+
+                </figure>
+
+            </div>
+
+            <div class="review-signature">
+                {% translate "— Website creator" %}
+            </div>
+
+        </article>
+
+                    <article class="history-article community-contribution">
+
+    <h3>{% translate "My Contribution to the Mafia Community" %}</h3>
+
+    <p>
+        {% translate "My passion for Mafia II extends beyond playing the game. I also created a Steam Community guide dedicated to the game's Playboy collectibles, which has received over 10,000 views." %}
+    </p>
+
+    <p>
+        {% translate "Although the guide was published for Mafia II: Definitive Edition, the featured collectibles also appear in the original game." %}
+    </p>
+
+    <p class="content-warning">
+        {% translate "18+ · External content contains nudity." %}
+    </p>
+
+    <a class="community-link"
+       href="https://steamcommunity.com/sharedfiles/filedetails/?id=3311674824"
+       target="_blank"
+       rel="noopener noreferrer">
+        {% translate "View my Steam Community guide" %} ↗
+    </a>
+
+</article>
+
+{% include 'pages/game_resources.html' with speedrun_url='https://www.speedrun.com/mafia_2' steam_id=50130 pcwiki_url='https://www.pcgamingwiki.com/wiki/Mafia_II' has_achievements=True only %}
+
+        <div class="ornament archive-end">◆</div>
+
+    </section>
+
+</div>
+{% include 'pages/comments.html' %}
+{% endblock %}

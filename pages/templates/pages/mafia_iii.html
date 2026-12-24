@@ -1,0 +1,750 @@
+{% extends 'pages/base.html' %}
+{% load static i18n %}
+
+{% block title %}{% blocktranslate trimmed %}Mafia III: Definitive Edition Fan Website{% endblocktranslate %}{% endblock %}
+
+{% block content %}
+
+<div class="game-page">
+
+    <h1>{% blocktranslate trimmed %}Mafia III: Definitive Edition{% endblocktranslate %}</h1>
+    <p class="game-meta">{% blocktranslate trimmed %}2016 · Hangar 13 · Definitive Edition 2020{% endblocktranslate %}</p>
+    {% include 'pages/rating.html' %}
+
+
+    <!-- Главный баннер -->
+
+    <figure class="banner-frame">
+
+        <div class="banner-image">
+
+            <img class="game-banner"
+                 src="{% static 'pages/images/mafia_iii/banner.jpg' %}"
+                 alt="{% translate 'Mafia III' %}">
+
+        </div>
+
+        <figcaption>{% blocktranslate trimmed %}New Bordeaux, 1968{% endblocktranslate %}</figcaption>
+
+    </figure>
+
+
+    <!-- Краткое описание игры -->
+
+    <section class="game-intro">
+
+        <div class="ornament">◆</div>
+
+        <p class="game-description">
+            {% blocktranslate trimmed %}Set in 1968, Mafia III follows Vietnam veteran Lincoln Clay in New Bordeaux, a fictional city inspired by New Orleans. After losing his adoptive family, Lincoln forms an alliance to dismantle the criminal empire of Sal Marcano.{% endblocktranslate %}
+        </p>
+
+        <div class="ornament">◆</div>
+
+    </section>
+
+
+    <!-- Архив персонажей -->
+
+    <section class="character-section">
+
+        <h2>{% blocktranslate trimmed %}Character Dossiers{% endblocktranslate %}</h2>
+
+        <p class="archive-subtitle">
+            {% blocktranslate trimmed %}New Bordeaux · Classified Archives{% endblocktranslate %}
+        </p>
+
+        <div class="dossiers dossiers-eight">
+
+
+            <!-- LINCOLN CLAY -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 001{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_iii/clay.jpg' %}"
+                         alt="{% translate 'Lincoln Clay' %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}Lincoln Clay{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Background:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Vietnam veteran{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Affiliation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Lincoln's crew{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Home:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}New Bordeaux{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Role:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Protagonist{% endblocktranslate %}</p>
+
+                        <span class="dossier-status">
+                            {% blocktranslate trimmed %}● SUBJECT UNDER INVESTIGATION{% endblocktranslate %}
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>
+                        {% blocktranslate trimmed %}An orphan and Vietnam veteran, Lincoln returns to New Bordeaux hoping to leave crime behind. After the betrayal of his adoptive family, he turns against the Marcano organization.{% endblocktranslate %}
+                    </p>
+
+                    <h4>{% blocktranslate trimmed %}Known Associates{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">
+                        {% blocktranslate trimmed %}John Donovan, Father James.{% endblocktranslate %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}N.B. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 001{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- VITO SCALETTA -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 002{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_iii/Vito.jpg' %}"
+                         alt="{% translate 'Vito Scaletta' %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}Vito Scaletta{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Origin:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Sicily, Italy{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Affiliation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Lincoln's crew{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Territory:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}River Row{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Role:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Underboss{% endblocktranslate %}</p>
+
+                        <span class="dossier-status">
+                            {% blocktranslate trimmed %}● SUBJECT UNDER INVESTIGATION{% endblocktranslate %}
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>
+                        {% blocktranslate trimmed %}The protagonist of Mafia II returns as a mobster living in New Bordeaux. After falling out with the Marcano organization, he becomes one of Lincoln's three principal allies.{% endblocktranslate %}
+                    </p>
+
+                    <h4>{% blocktranslate trimmed %}Known Associates{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">
+                        {% blocktranslate trimmed %}Lincoln Clay, Cassandra, Thomas Burke.{% endblocktranslate %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}N.B. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 002{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- CASSANDRA -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 003{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_iii/cassandra.jpg' %}"
+                         alt="{% translate 'Cassandra' %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}Cassandra{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Affiliation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Haitian Mob{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Territory:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Delray Hollow{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Role:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Underboss{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Associate:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Lincoln Clay{% endblocktranslate %}</p>
+
+                        <span class="dossier-status">
+                            {% blocktranslate trimmed %}● SUBJECT UNDER INVESTIGATION{% endblocktranslate %}
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>
+                        {% blocktranslate trimmed %}The leader of the Haitian Mob joins Lincoln in his campaign against Marcano. Her organization becomes part of the alliance seeking control of New Bordeaux.{% endblocktranslate %}
+                    </p>
+
+                    <h4>{% blocktranslate trimmed %}Known Associates{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">
+                        {% blocktranslate trimmed %}Lincoln Clay, Emmanuel Lazare.{% endblocktranslate %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}N.B. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 003{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- THOMAS BURKE -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 004{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_iii/Burke.jpg' %}"
+                         alt="{% translate 'Thomas Burke' %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}Thomas Burke{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Affiliation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Irish Mob{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Territory:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Pointe Verdun{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Role:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Underboss{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Associate:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Lincoln Clay{% endblocktranslate %}</p>
+
+                        <span class="dossier-status">
+                            {% blocktranslate trimmed %}● SUBJECT UNDER INVESTIGATION{% endblocktranslate %}
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>
+                        {% blocktranslate trimmed %}The leader of the Irish Mob has his own reasons for opposing Marcano. He joins Lincoln's alliance and helps challenge the existing criminal order.{% endblocktranslate %}
+                    </p>
+
+                    <h4>{% blocktranslate trimmed %}Known Associates{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">
+                        {% blocktranslate trimmed %}Lincoln Clay, Nicki Burke.{% endblocktranslate %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}N.B. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 004{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- JOHN DONOVAN -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 005{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_iii/John.jpg' %}"
+                         alt="{% translate 'John Donovan' %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}John Donovan{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Occupation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}CIA operative{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Background:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Vietnam{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Associate:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Lincoln Clay{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Role:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Intelligence support{% endblocktranslate %}</p>
+
+                        <span class="dossier-status">
+                            {% blocktranslate trimmed %}● INTELLIGENCE CONTACT{% endblocktranslate %}
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>
+                        {% blocktranslate trimmed %}Lincoln's former CIA handler helps him investigate the Marcano organization. He gathers intelligence on its members and identifies potential allies.{% endblocktranslate %}
+                    </p>
+
+                    <h4>{% blocktranslate trimmed %}Known Associates{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">
+                        {% blocktranslate trimmed %}Lincoln Clay.{% endblocktranslate %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}N.B. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 005{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- FATHER JAMES -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 006{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_iii/Father.jpg' %}"
+                         alt="{% translate 'Father James' %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}Father James{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Occupation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Priest{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Home:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}New Bordeaux{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Associate:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Lincoln Clay{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Role:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Mentor{% endblocktranslate %}</p>
+
+                        <span class="dossier-status civilian">
+                            {% blocktranslate trimmed %}● CIVILIAN{% endblocktranslate %}
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>
+                        {% blocktranslate trimmed %}Father James helps Lincoln recover after the betrayal of his family. He serves as a moral counterpoint to Lincoln's pursuit of revenge.{% endblocktranslate %}
+                    </p>
+
+                    <h4>{% blocktranslate trimmed %}Known Associates{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">
+                        {% blocktranslate trimmed %}Lincoln Clay.{% endblocktranslate %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}N.B. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 006{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- SAL MARCANO -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 007{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_iii/Marcano.jpg' %}"
+                         alt="{% translate 'Sal Marcano' %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}Sal Marcano{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Occupation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Crime boss{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Affiliation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Marcano crime family{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Son:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Giorgi Marcano{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Role:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Main antagonist{% endblocktranslate %}</p>
+
+                        <span class="dossier-status">
+                            {% blocktranslate trimmed %}● HIGH-PRIORITY SUBJECT{% endblocktranslate %}
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>
+                        {% blocktranslate trimmed %}The head of the criminal organization dominating New Bordeaux. The betrayal of Lincoln's adoptive family sets the central conflict of the game in motion.{% endblocktranslate %}
+                    </p>
+
+                    <h4>{% blocktranslate trimmed %}Known Associates{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">
+                        {% blocktranslate trimmed %}Giorgi Marcano, Marcano crime family.{% endblocktranslate %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}N.B. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 007{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- GIORGI MARCANO -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 008{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_iii/GiorgiMarcano.jpg' %}"
+                         alt="{% translate 'Giorgi Marcano' %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}Giorgi Marcano{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Affiliation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Marcano crime family{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Father:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Sal Marcano{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Role:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Antagonist{% endblocktranslate %}</p>
+
+                        <span class="dossier-status">
+                            {% blocktranslate trimmed %}● HIGH-PRIORITY SUBJECT{% endblocktranslate %}
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>
+                        {% blocktranslate trimmed %}The son of Sal Marcano and a member of his criminal organization. His involvement in the betrayal of Lincoln and his family makes him a central figure in the conflict.{% endblocktranslate %}
+                    </p>
+
+                    <h4>{% blocktranslate trimmed %}Known Associates{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">
+                        {% blocktranslate trimmed %}Sal Marcano.{% endblocktranslate %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}N.B. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 008{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- Коллективное досье преступной организации -->
+
+            <article class="dossier" style="grid-column: 1 / -1;">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 009{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-info">
+
+                    <h3>{% blocktranslate trimmed %}Marcano Criminal Network{% endblocktranslate %}</h3>
+
+                    <p><strong>{% blocktranslate trimmed %}Leader:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Sal Marcano{% endblocktranslate %}</p>
+
+                    <p>
+                        <strong>{% blocktranslate trimmed %}Structure:{% endblocktranslate %}</strong>
+                        {% blocktranslate trimmed %}Capos, lieutenants and racket bosses{% endblocktranslate %}
+                    </p>
+
+                    <span class="dossier-status">
+                        {% blocktranslate trimmed %}● ORGANIZED CRIME NETWORK{% endblocktranslate %}
+                    </span>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Organization Overview{% endblocktranslate %}</h4>
+
+                    <p>
+                        {% blocktranslate trimmed %}Beyond the central members of the Marcano family, a network of criminal bosses and their associates controls rackets across New Bordeaux. Lincoln's campaign involves disrupting these businesses, confronting their leaders and transferring territory to his allies.{% endblocktranslate %}
+                    </p>
+
+                    <h4>{% blocktranslate trimmed %}Selected Figures{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">
+                        {% blocktranslate trimmed %}Lou Marcano, Olivia Marcano, Tommy Marcano, Tony Derazio, Frank Pagani and Ritchie Doucet.{% endblocktranslate %}
+                    </p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}N.B. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 009{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- Источники информации о персонажах -->
+
+        <div class="history-sources">
+
+            <span>{% blocktranslate trimmed %}Character sources:{% endblocktranslate %}</span>
+
+            <a href="https://cdn.2kgames.com/mafiagame.com/Mafia-Crime-Family-Tree-Franchise.pdf"
+               target="_blank"
+               rel="noopener noreferrer">
+                {% blocktranslate trimmed %}Official Mafia Family Tree ↗{% endblocktranslate %}
+            </a>
+
+            <a href="https://mafia.wiki.gg/wiki/Assets_and_Kill_List"
+               target="_blank"
+               rel="noopener noreferrer">
+                {% blocktranslate trimmed %}In-game dossier transcripts ↗{% endblocktranslate %}
+            </a>
+
+            <a href="https://en.wikipedia.org/wiki/Mafia_III"
+               target="_blank"
+               rel="noopener noreferrer">
+                {% blocktranslate trimmed %}Plot overview ↗{% endblocktranslate %}
+            </a>
+
+        </div>
+
+        <div class="ornament archive-end">◆</div>
+
+    </section>
+
+
+    <!-- История разработки игры -->
+
+    <section class="game-history">
+
+        <h2>{% blocktranslate trimmed %}Behind the Game{% endblocktranslate %}</h2>
+
+        <p class="section-subtitle">
+            {% blocktranslate trimmed %}A different direction for the Mafia series{% endblocktranslate %}
+        </p>
+
+        <article class="history-article">
+
+            <h3>{% blocktranslate trimmed %}A New Era{% endblocktranslate %}</h3>
+
+            <p>
+                {% blocktranslate trimmed %}Hangar 13 developed Mafia III for release on October 7, 2016, on PC, PlayStation 4 and Xbox One. The studio moved the series into 1968, choosing a setting inspired by New Orleans.{% endblocktranslate %}
+            </p>
+
+            <h3>{% blocktranslate trimmed %}Building New Bordeaux{% endblocktranslate %}</h3>
+
+            <p>
+                {% blocktranslate trimmed %}In a 2016 interview, the developers explained their intention to connect open-world activities with the narrative. The city's criminal hierarchy and its businesses became part of the player's progression through the story.{% endblocktranslate %}
+            </p>
+
+            <h3>{% blocktranslate trimmed %}Technical Development{% endblocktranslate %}</h3>
+
+            <p>
+                {% blocktranslate trimmed %}At GDC 2018, Hangar 13 technical director Jan Kratochvil presented lessons from rebuilding the game's engine during development.{% endblocktranslate %}
+            </p>
+
+            <h3>{% blocktranslate trimmed %}Definitive Edition{% endblocktranslate %}</h3>
+
+            <p>
+                {% blocktranslate trimmed %}On May 19, 2020, Mafia III was reintroduced as part of Mafia: Trilogy, with its original bonus add-on content included.{% endblocktranslate %}
+            </p>
+
+            <div class="history-sources">
+
+                <span>{% blocktranslate trimmed %}Development sources:{% endblocktranslate %}</span>
+
+                <a href="https://www.redbull.com/int-en/mafia-iii-hangar-13-interview"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    {% blocktranslate trimmed %}Hangar 13 Interview ↗{% endblocktranslate %}
+                </a>
+
+                <a href="https://media.gdcvault.com/gdc2018/presentations/Kratochvil_jan_rebuilding_your_engine.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    {% blocktranslate trimmed %}GDC 2018 Presentation ↗{% endblocktranslate %}
+                </a>
+
+                <a href="https://newsroom.2k.com/news/an-offer-you-cant-refuse-2k-announces-mafia-trilogy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    {% blocktranslate trimmed %}2K — Mafia: Trilogy ↗{% endblocktranslate %}
+                </a>
+
+                <a href="https://ir.take2games.com/static-files/6b422d3e-0436-434f-9fd9-7400f88bf492"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    {% blocktranslate trimmed %}Original Release Announcement ↗{% endblocktranslate %}
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Личный обзор автора -->
+
+        <article class="history-article personal-review">
+
+            <h3>{% blocktranslate trimmed %}My Personal Experience{% endblocktranslate %}</h3>
+
+            <p>
+                {% blocktranslate trimmed %}I really enjoy Mafia III. Its story is presented in a remarkably cinematic way, and New Bordeaux offers a large world to explore. However, the gameplay desperately needs more variety. Too often, it comes down to grinding, grinding, and more grinding.{% endblocktranslate %}
+            </p>
+
+            <p>
+                {% blocktranslate trimmed %}If you expect another masterpiece in the style of Mafia or Mafia II, you should be prepared for a very different kind of game. Personally, I prefer to approach Mafia III as a standalone experience rather than judge it by the standards of the earlier entries. That makes it much more enjoyable for me.{% endblocktranslate %}
+            </p>
+
+            <p>
+                {% blocktranslate trimmed %}At the time of writing, I have spent 146 hours playing Mafia III and completed it to 100%. It certainly did not happen on my first attempt — probably my third. Once the game draws you in, it can be surprisingly difficult to put down.{% endblocktranslate %}
+            </p>
+
+            <p>
+                {% blocktranslate trimmed %}Unfortunately, there are plenty of bugs, from broken mirror reflections to extreme lighting glitches that can wash out the screen.{% endblocktranslate %}
+            </p>
+
+            <p>
+                {% blocktranslate trimmed %}I would recommend Mafia III to anyone who enjoys gradually taking control of an entire city and wants something more extensive than a seven-to-nine-hour story campaign.{% endblocktranslate %}
+            </p>
+
+
+            <!-- Первый забавный баг -->
+
+            <div class="bug-section">
+
+                <h3>{% blocktranslate trimmed %}When Mafia Goes Wrong{% endblocktranslate %}</h3>
+
+                <p class="bug-subtitle">
+                    {% blocktranslate trimmed %}Even New Bordeaux has its share of unexpected technical problems.{% endblocktranslate %}
+                </p>
+
+                <figure class="bug-screenshot">
+
+                    <img src="{% static 'pages/images/mafia_iii/bug1.jpg' %}"
+                         alt="{% translate 'Mafia III glitch' %}">
+
+                    <figcaption>
+                        {% blocktranslate trimmed %}An unexpected moment in New Bordeaux{% endblocktranslate %}
+                    </figcaption>
+
+                </figure>
+
+            </div>
+
+
+            <!-- Второй забавный баг -->
+
+            <div class="bug-section">
+
+                <h3>{% blocktranslate trimmed %}Another Unexpected Moment{% endblocktranslate %}</h3>
+
+                <p class="bug-subtitle">
+                    {% blocktranslate trimmed %}Not everything in New Bordeaux works as intended.{% endblocktranslate %}
+                </p>
+
+                <figure class="bug-screenshot">
+
+                    <img src="{% static 'pages/images/mafia_iii/bug2.jpg' %}"
+                         alt="{% translate 'Another Mafia III glitch' %}">
+
+                    <figcaption>
+                        {% blocktranslate trimmed %}The unpredictable side of Mafia III{% endblocktranslate %}
+                    </figcaption>
+
+                </figure>
+
+            </div>
+
+
+            <!-- Подпись автора -->
+
+            <div class="review-signature">
+                {% blocktranslate trimmed %}— Website creator{% endblocktranslate %}
+            </div>
+
+        </article>
+
+{% include 'pages/game_resources.html' with speedrun_url='https://www.speedrun.com/mafia_3' steam_id=360430 pcwiki_url='https://www.pcgamingwiki.com/wiki/Mafia_III' has_achievements=True only %}
+
+        <div class="ornament archive-end">◆</div>
+
+    </section>
+
+</div>
+{% include 'pages/comments.html' %}
+{% endblock %}

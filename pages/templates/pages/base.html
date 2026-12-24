@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+{% load static i18n %}
+{% get_current_language as CURRENT_LANGUAGE %}
+
+<html lang="{{ CURRENT_LANGUAGE }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}{% endblock %}</title>
+
+    <link rel="stylesheet" href="{% static 'pages/css/style.css' %}">
+</head>
+
+<body class="{% block body_class %}{% endblock %}">
+
+{% include 'pages/auth_navigation.html' %}
+
+<div class="christmas-garland" aria-hidden="true"></div>
+
+{# Back button / Кнопка возврата #}
+{% block back_link %}
+    <a class="back-link" href="{% url 'home' %}">
+        ← {% translate "Back to Home" %}
+    </a>
+{% endblock %}
+
+{# Page content / Содержимое страницы #}
+{% block content %}
+{% endblock %}
+
+{# Website footer / Подвал сайта #}
+<footer class="site-footer">
+    <p class="author">
+        {% translate "Designed and developed by Vadim Oreshkin" %} · 2026
+    </p>
+
+    <p>
+        {% translate "An independent, unofficial fan website dedicated to the Mafia franchise." %}
+    </p>
+
+    <p>
+        {% blocktranslate trimmed %}
+            This website is not affiliated with or endorsed by
+            2K, Hangar 13, or Take-Two Interactive.
+        {% endblocktranslate %}
+    </p>
+
+    <p>
+        {% blocktranslate trimmed %}
+            All game titles, trademarks, logos, and artwork
+            belong to their respective rights holders.
+        {% endblocktranslate %}
+    </p>
+</footer>
+
+{# Seasonal decorations / Сезонное оформление #}
+<script src="{% static 'pages/js/christmas.js' %}" defer></script>
+
+{% include 'pages/messages.html' %}
+
+</body>
+</html>

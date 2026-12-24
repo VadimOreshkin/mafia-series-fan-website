@@ -1,0 +1,122 @@
+{% load i18n %}
+
+<!-- Полезные ресурсы игрового сообщества -->
+
+<article class="history-article game-resources">
+
+    <h3>{% translate "Beyond the Game" %}</h3>
+
+    <p class="resources-subtitle">
+        {% translate "Explore more of the Mafia community." %}
+    </p>
+
+    <div class="resources-grid">
+
+        <!-- Мировые рекорды -->
+
+        <div class="resource-item">
+
+            <span class="resource-icon">🏆</span>
+
+            <div>
+                <h4>{% translate "World Records & Speedruns" %}</h4>
+
+                <p>
+                    {% blocktranslate trimmed %}
+                        Discover world records, speedrunning
+                        categories and competitive playthroughs.
+                    {% endblocktranslate %}
+                </p>
+
+                <a href="{{ speedrun_url }}"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Speedrun.com ↗
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Руководства сообщества -->
+
+        <div class="resource-item">
+
+            <span class="resource-icon">📖</span>
+
+            <div>
+                <h4>{% translate "Community Guides" %}</h4>
+
+                <p>
+                    {% blocktranslate trimmed %}
+                        Walkthroughs, collectibles, secrets
+                        and useful gameplay tips.
+                    {% endblocktranslate %}
+                </p>
+
+                <a href="https://steamcommunity.com/app/{{ steam_id }}/guides/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    {% translate "Steam Community Guides" %} ↗
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Достижения -->
+
+        {% if has_achievements %}
+
+            <div class="resource-item">
+
+                <span class="resource-icon">🏅</span>
+
+                <div>
+                    <h4>{% translate "Achievement Hunting" %}</h4>
+
+                    <p>
+                        {% blocktranslate trimmed %}
+                            Explore achievements and challenges
+                            on your way to 100% completion.
+                        {% endblocktranslate %}
+                    </p>
+
+                    <a href="https://steamcommunity.com/stats/{{ steam_id }}/achievements/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        {% translate "Steam Achievements" %} ↗
+                    </a>
+                </div>
+
+            </div>
+
+        {% endif %}
+
+        <!-- Модификации и технические решения -->
+
+        <div class="resource-item">
+
+            <span class="resource-icon">⚙</span>
+
+            <div>
+                <h4>{% translate "Mods & Technical Fixes" %}</h4>
+
+                <p>
+                    {% blocktranslate trimmed %}
+                        Discover technical solutions,
+                        compatibility improvements
+                        and community modifications.
+                    {% endblocktranslate %}
+                </p>
+
+                <a href="{{ pcwiki_url }}"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    PCGamingWiki ↗
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</article>

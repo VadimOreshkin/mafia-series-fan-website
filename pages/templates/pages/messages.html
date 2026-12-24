@@ -1,0 +1,49 @@
+{% load static i18n %}
+
+{# Website notifications / Уведомления сайта #}
+{% if messages %}
+    <div class="toast-container">
+
+        {% for message in messages %}
+            <div class="site-toast {% if message.level_tag == 'error' %}toast-error{% endif %}"
+                 role="{% if message.level_tag == 'error' %}alert{% else %}status{% endif %}">
+
+                <span class="toast-icon">
+                    {% if message.level_tag == 'error' %}
+                        ✕
+                    {% else %}
+                        ✓
+                    {% endif %}
+                </span>
+
+                <div class="toast-message">
+
+                    <div class="toast-title">
+                        {% if message.level_tag == 'error' %}
+                            {% translate "Error" %}
+                        {% else %}
+                            {% translate "Notification" %}
+                        {% endif %}
+                    </div>
+
+                    <div class="toast-description">
+                        {{ message }}
+                    </div>
+
+                </div>
+
+                <button type="button"
+                        class="toast-close"
+                        aria-label="{% translate 'Close notification' %}">
+                    ×
+                </button>
+
+                <div class="toast-progress"></div>
+
+            </div>
+        {% endfor %}
+
+    </div>
+
+    <script src="{% static 'pages/js/messages.js' %}" defer></script>
+{% endif %}

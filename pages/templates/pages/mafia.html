@@ -1,0 +1,606 @@
+{% extends 'pages/base.html' %}
+{% load static i18n %}
+
+{% block title %}
+    {% translate "Mafia: The City of Lost Heaven Fan Website" %}
+{% endblock %}
+
+{% block content %}
+
+<div class="game-page">
+
+    <h1>Mafia: The City of Lost Heaven</h1>
+
+    <p class="game-meta">2002 · Illusion Softworks</p>
+    {% include 'pages/rating.html' %}
+
+    <figure class="banner-frame">
+
+        <div class="banner-image">
+            <img class="game-banner"
+                 src="{% static 'pages/images/mafia_2002/screen-thelosthraven.jpg' %}"
+                 alt="{% translate "Lost Heaven" %}">
+        </div>
+
+        <figcaption>{% translate "Lost Heaven, 1930s" %}</figcaption>
+
+    </figure>
+
+    <section class="game-intro">
+
+        <div class="ornament">◆</div>
+
+        <p class="game-description">
+            {% translate "Set in the fictional city of Lost Heaven during the 1930s, Mafia tells the story of Thomas Angelo, a taxi driver whose life changes forever when he becomes involved with the Salieri crime family." %}
+        </p>
+
+        <div class="ornament">◆</div>
+
+    </section>
+
+<section class="character-section">
+
+    <h2>{% translate "Character Dossiers" %}</h2>
+
+    <p class="archive-subtitle">
+        {% translate "Lost Heaven Police Department · Classified Archives" %}
+    </p>
+
+    <div class="dossiers dossiers-eight">
+
+        <!-- Thomas Angelo -->
+
+        <article class="dossier">
+
+            <div class="dossier-header">
+                <span>{% translate "CASE FILE № 001" %}</span>
+                <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+            </div>
+
+            <div class="dossier-profile">
+
+                <img class="dossier-photo"
+                     src="{% static 'pages/images/mafia_2002/Tomy.jpg' %}"
+                     alt="{% translate "Thomas Angelo" %}">
+
+                <div class="dossier-info">
+                    <h3>{% translate "Thomas Angelo" %}</h3>
+
+                    <p><strong>{% translate "Alias:" %}</strong> {% translate "Tommy" %}</p>
+                    <p><strong>{% translate "Occupation:" %}</strong> {% translate "Taxi driver / Mobster" %}</p>
+                    <p><strong>{% translate "Affiliation:" %}</strong> {% translate "Salieri crime family" %}</p>
+                    <p><strong>{% translate "Role:" %}</strong> {% translate "Protagonist" %}</p>
+
+                    <span class="dossier-status">
+                        {% translate "● SUBJECT UNDER INVESTIGATION" %}
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="dossier-history">
+
+                <h4>{% translate "Personal History" %}</h4>
+
+                <p>
+                    {% translate "A taxi driver in Lost Heaven whose ordinary life changes after an encounter with Paulie and Sam. Drawn into organized crime, Tommy gradually begins to question the price of loyalty, wealth and power." %}
+                </p>
+
+                <h4>{% translate "Memorable Quote" %}</h4>
+
+                <p class="character-quote">
+                    {% translate "“I think it's important to keep a balance in things.”" %}
+                </p>
+
+            </div>
+
+            <div class="dossier-footer">
+                <span>{% translate "L.H.P.D. — ARCHIVE DIVISION" %}</span>
+                <span>{% translate "FILE 001" %}</span>
+            </div>
+
+        </article>
+
+
+        <!-- Paulie -->
+
+        <article class="dossier">
+
+            <div class="dossier-header">
+                <span>{% translate "CASE FILE № 002" %}</span>
+                <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+            </div>
+
+            <div class="dossier-profile">
+
+                <img class="dossier-photo"
+                     src="{% static 'pages/images/mafia_2002/Poly.jpg' %}"
+                     alt="{% translate "Paulie" %}">
+
+                <div class="dossier-info">
+                    <h3>{% translate "Paulie" %}</h3>
+
+                    <p><strong>{% translate "Occupation:" %}</strong> {% translate "Mobster" %}</p>
+                    <p><strong>{% translate "Affiliation:" %}</strong> {% translate "Salieri crime family" %}</p>
+                    <p><strong>{% translate "Associates:" %}</strong> {% translate "Tommy, Sam" %}</p>
+                    <p><strong>{% translate "Role:" %}</strong> {% translate "Close companion" %}</p>
+
+                    <span class="dossier-status">
+                        {% translate "● SUBJECT UNDER INVESTIGATION" %}
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="dossier-history">
+
+                <h4>{% translate "Personal History" %}</h4>
+
+                <p>
+                    {% translate "Raised on the streets, Paulie found a place within Salieri's organization. His unpredictable temperament contrasts with his sense of humor and close friendship with Tommy." %}
+                </p>
+
+                <h4>{% translate "Memorable Quote" %}</h4>
+
+                <p class="character-quote">
+                    {% translate "“This is the life. Total ease, countryside, no stress.”" %}
+                </p>
+
+            </div>
+
+            <div class="dossier-footer">
+                <span>{% translate "L.H.P.D. — ARCHIVE DIVISION" %}</span>
+                <span>{% translate "FILE 002" %}</span>
+            </div>
+
+        </article>
+
+
+        <!-- Sam -->
+
+        <article class="dossier">
+
+            <div class="dossier-header">
+                <span>{% translate "CASE FILE № 003" %}</span>
+                <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+            </div>
+
+            <div class="dossier-profile">
+
+                <img class="dossier-photo"
+                     src="{% static 'pages/images/mafia_2002/Sam.jpg' %}"
+                     alt="{% translate "Sam" %}">
+
+                <div class="dossier-info">
+                    <h3>{% translate "Sam" %}</h3>
+
+                    <p><strong>{% translate "Occupation:" %}</strong> {% translate "Mobster" %}</p>
+                    <p><strong>{% translate "Affiliation:" %}</strong> {% translate "Salieri crime family" %}</p>
+                    <p><strong>{% translate "Associates:" %}</strong> {% translate "Tommy, Paulie" %}</p>
+                    <p><strong>{% translate "Role:" %}</strong> {% translate "Trusted associate" %}</p>
+
+                    <span class="dossier-status">
+                        {% translate "● SUBJECT UNDER INVESTIGATION" %}
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="dossier-history">
+
+                <h4>{% translate "Personal History" %}</h4>
+
+                <p>
+                    {% translate "Sam is an established member of Salieri's organization. Alongside Paulie, he introduces Tommy to the criminal world. His reserved nature contrasts with Paulie's impulsive personality." %}
+                </p>
+
+                <h4>{% translate "Memorable Quote" %}</h4>
+
+                <p class="character-quote">
+                    {% translate "“Friendship ain't worth shit!”" %}
+                </p>
+
+            </div>
+
+            <div class="dossier-footer">
+                <span>{% translate "L.H.P.D. — ARCHIVE DIVISION" %}</span>
+                <span>{% translate "FILE 003" %}</span>
+            </div>
+
+        </article>
+
+
+        <!-- Don Salieri -->
+
+        <article class="dossier">
+
+            <div class="dossier-header">
+                <span>{% translate "CASE FILE № 004" %}</span>
+                <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+            </div>
+
+            <div class="dossier-profile">
+
+                <img class="dossier-photo"
+                     src="{% static 'pages/images/mafia_2002/Don.jpg' %}"
+                     alt="{% translate "Don Salieri" %}">
+
+                <div class="dossier-info">
+                    <h3>{% translate "Don Salieri" %}</h3>
+
+                    <p><strong>{% translate "Occupation:" %}</strong> {% translate "Crime boss" %}</p>
+                    <p><strong>{% translate "Affiliation:" %}</strong> {% translate "Salieri crime family" %}</p>
+                    <p><strong>{% translate "Rival:" %}</strong> {% translate "Don Morello" %}</p>
+                    <p><strong>{% translate "Role:" %}</strong> {% translate "Family leader" %}</p>
+
+                    <span class="dossier-status">
+                        {% translate "● HIGH-PRIORITY SUBJECT" %}
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="dossier-history">
+
+                <h4>{% translate "Personal History" %}</h4>
+
+                <p>
+                    {% translate "The head of one of Lost Heaven's major criminal organizations. Salieri presents himself as a reasonable businessman, but demands obedience from his men. His rivalry with Morello shapes much of the city's criminal conflict." %}
+                </p>
+
+                <h4>{% translate "Memorable Quote" %}</h4>
+
+                <p class="character-quote">
+                    {% translate "“We're one big family here.”" %}
+                </p>
+
+            </div>
+
+            <div class="dossier-footer">
+                <span>{% translate "L.H.P.D. — ARCHIVE DIVISION" %}</span>
+                <span>{% translate "FILE 004" %}</span>
+            </div>
+
+        </article>
+
+
+        <!-- Frank Colletti -->
+
+        <article class="dossier">
+
+            <div class="dossier-header">
+                <span>{% translate "CASE FILE № 005" %}</span>
+                <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+            </div>
+
+            <div class="dossier-profile">
+
+                <img class="dossier-photo"
+                     src="{% static 'pages/images/mafia_2002/Frank.jpg' %}"
+                     alt="{% translate "Frank Colletti" %}">
+
+                <div class="dossier-info">
+                    <h3>{% translate "Frank Colletti" %}</h3>
+
+                    <p><strong>{% translate "Occupation:" %}</strong> {% translate "Consigliere" %}</p>
+                    <p><strong>{% translate "Affiliation:" %}</strong> {% translate "Salieri crime family" %}</p>
+                    <p><strong>{% translate "Associate:" %}</strong> {% translate "Don Salieri" %}</p>
+                    <p><strong>{% translate "Role:" %}</strong> {% translate "Trusted adviser" %}</p>
+
+                    <span class="dossier-status">
+                        {% translate "● SUBJECT UNDER INVESTIGATION" %}
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="dossier-history">
+
+                <h4>{% translate "Personal History" %}</h4>
+
+                <p>
+                    {% translate "Salieri's longtime friend and trusted adviser. Frank oversees the organization's business affairs and provides guidance to its members. His responsibilities place him in a difficult position between personal and criminal loyalties." %}
+                </p>
+
+                <h4>{% translate "Memorable Quote" %}</h4>
+
+                <p class="character-quote">
+                    {% translate "“It's good that we're cleaning up the streets.”" %}
+                </p>
+
+            </div>
+
+            <div class="dossier-footer">
+                <span>{% translate "L.H.P.D. — ARCHIVE DIVISION" %}</span>
+                <span>{% translate "FILE 005" %}</span>
+            </div>
+
+        </article>
+
+
+        <!-- Sarah -->
+
+        <article class="dossier">
+
+            <div class="dossier-header">
+                <span>{% translate "CASE FILE № 006" %}</span>
+                <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+            </div>
+
+            <div class="dossier-profile">
+
+                <img class="dossier-photo"
+                     src="{% static 'pages/images/mafia_2002/Sara.jpg' %}"
+                     alt="{% translate "Sarah" %}">
+
+                <div class="dossier-info">
+                    <h3>{% translate "Sarah" %}</h3>
+
+                    <p><strong>{% translate "Father:" %}</strong> {% translate "Luigi" %}</p>
+                    <p><strong>{% translate "Spouse:" %}</strong> {% translate "Thomas Angelo" %}</p>
+                    <p><strong>{% translate "Residence:" %}</strong> {% translate "Lost Heaven" %}</p>
+                    <p><strong>{% translate "Role:" %}</strong> {% translate "Supporting character" %}</p>
+
+                    <span class="dossier-status civilian">
+                        {% translate "● CIVILIAN — RELATED PERSON" %}
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="dossier-history">
+
+                <h4>{% translate "Personal History" %}</h4>
+
+                <p>
+                    {% translate "The daughter of Luigi, the bartender at Salieri's establishment. Sarah becomes an important part of Tommy's personal life. Their relationship represents the possibility of a life beyond organized crime." %}
+                </p>
+
+                <h4>{% translate "Memorable Quote" %}</h4>
+
+                <p class="character-quote">
+                    {% translate "“Well, I think you're a very good bad man...”" %}
+                </p>
+
+            </div>
+
+            <div class="dossier-footer">
+                <span>{% translate "L.H.P.D. — ARCHIVE DIVISION" %}</span>
+                <span>{% translate "FILE 006" %}</span>
+            </div>
+
+        </article>
+
+        <!-- Don Morello -->
+
+<article class="dossier">
+
+    <div class="dossier-header">
+        <span>{% translate "CASE FILE № 007" %}</span>
+        <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+    </div>
+
+    <div class="dossier-profile">
+
+        <img class="dossier-photo"
+             src="{% static 'pages/images/mafia_2002/Morello.jpg' %}"
+             alt="{% translate "Don Morello" %}">
+
+        <div class="dossier-info">
+            <h3>{% translate "Don Morello" %}</h3>
+
+            <p><strong>{% translate "Occupation:" %}</strong> {% translate "Crime boss" %}</p>
+            <p><strong>{% translate "Affiliation:" %}</strong> {% translate "Morello crime family" %}</p>
+            <p><strong>{% translate "Rival:" %}</strong> {% translate "Don Salieri" %}</p>
+            <p><strong>{% translate "Role:" %}</strong> {% translate "Main antagonist" %}</p>
+
+            <span class="dossier-status">
+                {% translate "● HIGH-PRIORITY SUBJECT" %}
+            </span>
+        </div>
+
+    </div>
+
+    <div class="dossier-history">
+
+        <h4>{% translate "Personal History" %}</h4>
+
+        <p>
+            {% translate "A powerful and ruthless crime boss who controls a significant part of Lost Heaven. Once an associate of Salieri, Morello becomes his greatest rival. His ambition and violent methods fuel the conflict between the city's two criminal families." %}
+        </p>
+
+        <h4>{% translate "Character Profile" %}</h4>
+
+        <p class="character-quote">
+            {% translate "Ruthless, ambitious and driven by power." %}
+        </p>
+
+    </div>
+
+    <div class="dossier-footer">
+        <span>{% translate "L.H.P.D. — ARCHIVE DIVISION" %}</span>
+        <span>{% translate "FILE 007" %}</span>
+    </div>
+
+</article>
+
+
+<!-- Detective Norman -->
+
+<article class="dossier">
+
+    <div class="dossier-header">
+        <span>{% translate "CASE FILE № 008" %}</span>
+        <span class="classified">{% translate "CONFIDENTIAL" %}</span>
+    </div>
+
+    <div class="dossier-profile">
+
+        <img class="dossier-photo"
+             src="{% static 'pages/images/mafia_2002/Norman.jpg' %}"
+             alt="{% translate "Detective Norman" %}">
+
+        <div class="dossier-info">
+            <h3>{% translate "Detective Norman" %}</h3>
+
+            <p><strong>{% translate "Occupation:" %}</strong> {% translate "Police detective" %}</p>
+            <p><strong>{% translate "Affiliation:" %}</strong> {% translate "Law enforcement" %}</p>
+            <p><strong>{% translate "Contact:" %}</strong> {% translate "Thomas Angelo" %}</p>
+            <p><strong>{% translate "Role:" %}</strong> {% translate "Investigator" %}</p>
+
+            <span class="dossier-status civilian">
+                {% translate "● LAW ENFORCEMENT OFFICER" %}
+            </span>
+        </div>
+
+    </div>
+
+    <div class="dossier-history">
+
+        <h4>{% translate "Personal History" %}</h4>
+
+        <p>
+            {% translate "A police detective who meets Thomas Angelo in 1938 to hear his testimony. Their conversation forms the narrative framework of the game, revealing Tommy's experiences within the Salieri crime family." %}
+        </p>
+
+        <h4>{% translate "Character Profile" %}</h4>
+
+        <p class="character-quote">
+            {% translate "Professional, skeptical and determined to uncover the truth." %}
+        </p>
+
+    </div>
+
+    <div class="dossier-footer">
+        <span>{% translate "L.H.P.D. — ARCHIVE DIVISION" %}</span>
+        <span>{% translate "FILE 008" %}</span>
+    </div>
+
+</article>
+
+    </div>
+
+    <div class="ornament archive-end">◆</div>
+
+</section>
+
+    <section class="game-history">
+
+    <h2>{% translate "Behind the Game" %}</h2>
+
+    <p class="section-subtitle">
+        {% translate "The story behind a masterpiece" %}
+    </p>
+
+    <article class="history-article">
+
+        <h3>{% translate "The Birth of Mafia" %}</h3>
+
+        <p>
+            {% translate "The story of Mafia began in 1998 at the Czech development studio Illusion Softworks. A small team of five developers initially experimented with a fantasy role-playing game before turning their attention to a crime-themed project." %}
+        </p>
+
+        <p>
+            {% translate "Early concepts featured a police officer as the main character. However, writer and director Daniel Vávra proposed telling the story from the perspective of a gangster instead. Inspired by classic crime cinema, this idea became the foundation of Mafia." %}
+        </p>
+
+        <h3>{% translate "Behind the Development" %}</h3>
+
+        <p>
+            {% translate "Creating Lost Heaven was an ambitious technical challenge. The developers replaced their original game engine with LS3D, allowing them to build a more detailed and convincing urban environment." %}
+        </p>
+
+        <p>
+            {% translate "Development lasted nearly five years, during which the team expanded to approximately forty people. Even preparing a stable demonstration for E3 in 2001 required considerable effort." %}
+        </p>
+
+        <h3>{% translate "The Legacy" %}</h3>
+
+        <p>
+            {% translate "Released in 2002, Mafia distinguished itself through cinematic storytelling, historical atmosphere and memorable characters. Rather than simply presenting a criminal adventure, the game explored ambition, loyalty and the consequences of personal choices." %}
+        </p>
+
+        <p>
+            {% translate "Its success established the foundation for an entire franchise and remains an important chapter in the history of Czech game development." %}
+        </p>
+
+        <div class="history-sources">
+
+            <span>{% translate "Historical Sources:" %}</span>
+
+            <a href="https://blog.playstation.com/2017/08/29/my-life-in-the-mafia-games-looking-back-on-the-series-15-year-history/"
+               target="_blank"
+               rel="noopener noreferrer">
+                {% translate "Developer Retrospective ↗" %}
+            </a>
+
+            <a href="https://www.gamespot.com/articles/mafia-developer-diary/1100-2784078/"
+               target="_blank"
+               rel="noopener noreferrer">
+                {% translate "Developer Diary, 2001 ↗" %}
+            </a>
+
+            <a href="https://www.mobygames.com/game/7190/mafia/credits/windows/"
+               target="_blank"
+               rel="noopener noreferrer">
+                {% translate "Original Game Credits ↗" %}
+            </a>
+
+        </div>
+
+    </article>
+
+        <article class="history-article personal-review">
+
+    <h3>{% translate "My Personal Experience" %}</h3>
+
+    <p>
+        {% translate "I first discovered Mafia around 2016, watching reviews on YouTube before eventually playing the game myself." %}
+    </p>
+
+    <p>
+        {% translate "The story left a lasting impression on me, and I still consider it one of the strongest in the entire series. I love almost everything about this game, from the atmosphere of Lost Heaven to the experience of driving its classic cars." %}
+    </p>
+
+    <p>
+        {% translate "However, I absolutely hate the shooting controls. I've also encountered a few bugs and glitches, but none of them seriously affected my experience. Some were actually quite entertaining." %}
+    </p>
+
+    <div class="bug-section">
+
+        <h3>{% translate "When Mafia Goes Wrong" %}</h3>
+
+        <p class="bug-subtitle">
+            {% translate "Even masterpieces have their funny moments." %}
+        </p>
+
+        <figure class="bug-screenshot">
+
+            <img src="{% static 'pages/images/mafia_2002/bug1.jpg' %}"
+                 alt="{% translate "Mafia 2002 funny glitch" %}">
+
+            <figcaption>
+                {% translate "A funny moment in Lost Heaven" %}
+            </figcaption>
+
+        </figure>
+
+    </div>
+
+    <div class="review-signature">
+        {% translate "— Website creator" %}
+    </div>
+
+</article>
+
+{% include 'pages/game_resources.html' with speedrun_url='https://www.speedrun.com/mafia1' steam_id=40990 pcwiki_url='https://www.pcgamingwiki.com/wiki/Mafia' has_achievements=False only %}
+
+    <div class="ornament archive-end">◆</div>
+
+</section>
+
+    </div>
+
+{% include 'pages/comments.html' %}
+
+{% endblock %}

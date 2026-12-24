@@ -1,0 +1,55 @@
+{% extends 'pages/base.html' %}
+{% load i18n %}
+
+{% block title %}
+    {% translate "Confirm Your Email" %}
+{% endblock %}
+
+{% block content %}
+
+<main class="auth-page">
+
+    <div class="auth-container">
+
+        {% if confirmation %}
+
+            {# Email confirmation / Подтверждение электронной почты #}
+            <h1>{% translate "Confirm Your Email" %}</h1>
+
+            <p class="verification-text">
+                {% translate "Confirm your email address to complete your registration." %}
+            </p>
+
+            <form method="post"
+                  action="{% url 'account_confirm_email' confirmation.key %}"
+                  class="auth-form">
+
+                {% csrf_token %}
+
+                <button type="submit" class="auth-submit">
+                    {% translate "Confirm Email" %}
+                </button>
+
+            </form>
+
+        {% else %}
+
+            {# Invalid or expired link / Недействительная или просроченная ссылка #}
+            <h1>{% translate "Invalid Link" %}</h1>
+
+            <p class="verification-text">
+                {% translate "This confirmation link is invalid or has expired." %}
+            </p>
+
+            <a href="{% url 'account_login' %}"
+               class="auth-submit verification-button">
+                {% translate "Sign In" %}
+            </a>
+
+        {% endif %}
+
+    </div>
+
+</main>
+
+{% endblock %}

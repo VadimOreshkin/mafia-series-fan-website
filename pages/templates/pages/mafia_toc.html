@@ -1,0 +1,704 @@
+{% extends 'pages/base.html' %}
+{% load static i18n %}
+
+{% block title %}{% blocktranslate trimmed %}Mafia: The Old Country Fan Website{% endblocktranslate %}{% endblock %}
+
+{% block content %}
+
+<div class="game-page">
+
+    <h1>{% blocktranslate trimmed %}Mafia: The Old Country{% endblocktranslate %}</h1>
+    <p class="game-meta">{% blocktranslate trimmed %}2025 · Hangar 13{% endblocktranslate %}</p>
+    {% include 'pages/rating.html' %}
+
+
+    <!-- Главный баннер -->
+
+    <figure class="banner-frame">
+
+        <div class="banner-image">
+
+            <img class="game-banner"
+                 src="{% static 'pages/images/mafia_toc/banner.jpg.jpg' %}"
+                 alt="{% blocktranslate trimmed %}Mafia The Old Country{% endblocktranslate %}">
+
+        </div>
+
+        <figcaption>{% blocktranslate trimmed %}Sicily, early 1900s{% endblocktranslate %}</figcaption>
+
+    </figure>
+
+
+    <!-- Краткое описание игры -->
+
+    <section class="game-intro">
+
+        <div class="ornament">◆</div>
+
+        <p class="game-description">{% blocktranslate trimmed %}Set in Sicily at the beginning of the twentieth century, Mafia: The Old Country explores the origins of organized crime through the story of Enzo Favara. Seeking a better life after years of hardship in the sulfur mines, Enzo becomes involved with the Torrisi crime family and enters a world governed by loyalty, tradition and violence.{% endblocktranslate %}</p>
+
+        <div class="ornament">◆</div>
+
+    </section>
+
+
+    <!-- Архив персонажей -->
+
+    <section class="character-section">
+
+        <h2>{% blocktranslate trimmed %}Character Dossiers{% endblocktranslate %}</h2>
+
+        <p class="archive-subtitle">{% blocktranslate trimmed %}Valle Dorata · Classified Archives{% endblocktranslate %}</p>
+
+        <div class="dossiers dossiers-eight">
+
+
+            <!-- ENZO FAVARA -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 001{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_toc/Enzo.jpg' %}"
+                         alt="{% blocktranslate trimmed %}Enzo Favara{% endblocktranslate %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}Enzo Favara{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Origin:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Sicily{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Background:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Sulfur mine worker{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Affiliation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Torrisi family{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Role:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Protagonist{% endblocktranslate %}</p>
+
+                        <span class="dossier-status">{% blocktranslate trimmed %}● SUBJECT UNDER INVESTIGATION{% endblocktranslate %}</span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>{% blocktranslate trimmed %}Having endured years of forced labor in the sulfur mines, Enzo finds an opportunity to escape his former life by entering the service of Don Torrisi.{% endblocktranslate %}</p>
+
+                    <h4>{% blocktranslate trimmed %}Known Associates{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">{% blocktranslate trimmed %}Cesare Massaro, Luca Trapani, Isabella Torrisi.{% endblocktranslate %}</p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}V.D. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 001{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- CESARE MASSARO -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 002{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_toc/Cesare.jpg' %}"
+                         alt="{% blocktranslate trimmed %}Cesare Massaro{% endblocktranslate %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}Cesare Massaro{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Affiliation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Torrisi family{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Uncle:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Bernardo Torrisi{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Associate:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Enzo Favara{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Role:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Family member{% endblocktranslate %}</p>
+
+                        <span class="dossier-status">{% blocktranslate trimmed %}● SUBJECT UNDER INVESTIGATION{% endblocktranslate %}</span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>{% blocktranslate trimmed %}Don Torrisi's nephew works alongside Enzo on assignments for the family. Their relationship becomes an important part of Enzo's journey through the Sicilian criminal underworld.{% endblocktranslate %}</p>
+
+                    <h4>{% blocktranslate trimmed %}Known Associates{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">{% blocktranslate trimmed %}Enzo Favara, Bernardo Torrisi, Luca Trapani.{% endblocktranslate %}</p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}V.D. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 002{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- ISABELLA TORRISI -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 003{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_toc/izabela.jpg' %}"
+                         alt="{% blocktranslate trimmed %}Isabella Torrisi{% endblocktranslate %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}Isabella Torrisi{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Father:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Bernardo Torrisi{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Residence:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Sicily{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Connection:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Enzo Favara{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Role:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Supporting character{% endblocktranslate %}</p>
+
+                        <span class="dossier-status civilian">{% blocktranslate trimmed %}● CIVILIAN{% endblocktranslate %}</span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>{% blocktranslate trimmed %}The daughter of Don Torrisi develops a romantic relationship with Enzo. Their feelings come into conflict with the expectations and traditions of her family.{% endblocktranslate %}</p>
+
+                    <h4>{% blocktranslate trimmed %}Family Connections{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">{% blocktranslate trimmed %}Bernardo Torrisi, Cesare Massaro.{% endblocktranslate %}</p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}V.D. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 003{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- DON BERNARDO TORRISI -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 004{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_toc/don.jpg' %}"
+                         alt="{% blocktranslate trimmed %}Bernardo Torrisi{% endblocktranslate %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}Bernardo Torrisi{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Occupation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Crime boss{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Affiliation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Torrisi family{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Daughter:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Isabella Torrisi{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Role:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Family leader{% endblocktranslate %}</p>
+
+                        <span class="dossier-status">{% blocktranslate trimmed %}● HIGH-PRIORITY SUBJECT{% endblocktranslate %}</span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>{% blocktranslate trimmed %}The head of the Torrisi crime family gives Enzo the opportunity to prove himself. His authority and expectations shape Enzo's position within the organization.{% endblocktranslate %}</p>
+
+                    <h4>{% blocktranslate trimmed %}Known Associates{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">{% blocktranslate trimmed %}Luca Trapani, Tino Russo, Niccolò Galante.{% endblocktranslate %}</p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}V.D. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 004{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- LUCA TRAPANI -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 005{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_toc/Luca.jpg' %}"
+                         alt="{% blocktranslate trimmed %}Luca Trapani{% endblocktranslate %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}Luca Trapani{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Occupation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Underboss{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Affiliation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Torrisi family{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Wife:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Valentina Trapani{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Role:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Enzo's mentor{% endblocktranslate %}</p>
+
+                        <span class="dossier-status">{% blocktranslate trimmed %}● HIGH-PRIORITY SUBJECT{% endblocktranslate %}</span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>{% blocktranslate trimmed %}A senior member of the Torrisi organization, Luca guides Enzo during his early assignments and introduces him to the responsibilities of serving the family.{% endblocktranslate %}</p>
+
+                    <h4>{% blocktranslate trimmed %}Known Associates{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">{% blocktranslate trimmed %}Bernardo Torrisi, Enzo Favara, Cesare Massaro.{% endblocktranslate %}</p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}V.D. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 005{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- TINO RUSSO -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 006{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_toc/tino.jpg' %}"
+                         alt="{% blocktranslate trimmed %}Tino Russo{% endblocktranslate %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}Tino Russo{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Full name:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Agostino Russo{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Occupation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Consigliere{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Affiliation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Torrisi family{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Superior:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Bernardo Torrisi{% endblocktranslate %}</p>
+
+                        <span class="dossier-status">{% blocktranslate trimmed %}● HIGH-PRIORITY SUBJECT{% endblocktranslate %}</span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>{% blocktranslate trimmed %}An adviser to Don Torrisi, Tino remains suspicious of Enzo and questions his place within the family. He also assigns Enzo work on behalf of the organization.{% endblocktranslate %}</p>
+
+                    <h4>{% blocktranslate trimmed %}Known Associates{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">{% blocktranslate trimmed %}Bernardo Torrisi, Luca Trapani.{% endblocktranslate %}</p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}V.D. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 006{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- RUGGERO SPADARO -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 007{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_toc/Spadaro.jpg' %}"
+                         alt="{% blocktranslate trimmed %}Ruggero Spadaro{% endblocktranslate %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}Ruggero Spadaro{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Occupation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Crime boss{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Affiliation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Spadaro family{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Region:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Valle Dorata{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Role:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Rival crime boss{% endblocktranslate %}</p>
+
+                        <span class="dossier-status">{% blocktranslate trimmed %}● HIGH-PRIORITY SUBJECT{% endblocktranslate %}</span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>{% blocktranslate trimmed %}The leader of a rival criminal organization whose interests conflict with those of the Torrisi family. The relationship between these families contributes to the game's central conflict.{% endblocktranslate %}</p>
+
+                    <h4>{% blocktranslate trimmed %}Known Connections{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">{% blocktranslate trimmed %}Spadaro crime family, Bernardo Torrisi, Niccolò Galante.{% endblocktranslate %}</p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}V.D. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 007{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- LEO GALANTE -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 008{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_toc/LeoGalante.jpg' %}"
+                         alt="{% blocktranslate trimmed %}Leo Galante{% endblocktranslate %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}Leo Galante{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Full name:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Leone Galante{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Affiliation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Galante family{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Grandfather:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Niccolò Galante{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Role:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Criminal associate{% endblocktranslate %}</p>
+
+                        <span class="dossier-status">{% blocktranslate trimmed %}● SUBJECT UNDER INVESTIGATION{% endblocktranslate %}</span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>{% blocktranslate trimmed %}A young Leo Galante becomes involved in assignments alongside Enzo and Cesare. His appearance connects this period of Sicilian organized crime with the events of later Mafia games.{% endblocktranslate %}</p>
+
+                    <h4>{% blocktranslate trimmed %}Franchise Connections{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">{% blocktranslate trimmed %}Mafia II and Mafia III.{% endblocktranslate %}</p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}V.D. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 008{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- GIUSEPPE PALMINTERI -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 009{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_toc/Giuseppe.jpg' %}"
+                         alt="{% blocktranslate trimmed %}Giuseppe Palminteri{% endblocktranslate %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}Giuseppe Palminteri{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Occupation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Counterfeiter{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Region:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Sicily{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Connection:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Galante family{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Role:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Criminal associate{% endblocktranslate %}</p>
+
+                        <span class="dossier-status">{% blocktranslate trimmed %}● KNOWN ASSOCIATE{% endblocktranslate %}</span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>{% blocktranslate trimmed %}Giuseppe becomes involved in a counterfeiting operation connected to the Torrisi and Galante families. Following his arrest, Enzo participates in an operation to free him.{% endblocktranslate %}</p>
+
+                    <h4>{% blocktranslate trimmed %}Franchise Connections{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">{% blocktranslate trimmed %}Mafia II.{% endblocktranslate %}</p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}V.D. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 009{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+
+            <!-- PASQUALE -->
+
+            <article class="dossier">
+
+                <div class="dossier-header">
+                    <span>{% blocktranslate trimmed %}CASE FILE № 010{% endblocktranslate %}</span>
+                    <span class="classified">{% blocktranslate trimmed %}CONFIDENTIAL{% endblocktranslate %}</span>
+                </div>
+
+                <div class="dossier-profile">
+
+                    <img class="dossier-photo"
+                         src="{% static 'pages/images/mafia_toc/Pasquale.jpg' %}"
+                         alt="{% blocktranslate trimmed %}Pasquale{% endblocktranslate %}">
+
+                    <div class="dossier-info">
+
+                        <h3>{% blocktranslate trimmed %}Pasquale{% endblocktranslate %}</h3>
+
+                        <p><strong>{% blocktranslate trimmed %}Occupation:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Shopkeeper{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Speciality:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Mechanics{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Region:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Valle Dorata{% endblocktranslate %}</p>
+                        <p><strong>{% blocktranslate trimmed %}Role:{% endblocktranslate %}</strong> {% blocktranslate trimmed %}Supporting character{% endblocktranslate %}</p>
+
+                        <span class="dossier-status">{% blocktranslate trimmed %}● KNOWN ASSOCIATE{% endblocktranslate %}</span>
+
+                    </div>
+
+                </div>
+
+                <div class="dossier-history">
+
+                    <h4>{% blocktranslate trimmed %}Personal History{% endblocktranslate %}</h4>
+
+                    <p>{% blocktranslate trimmed %}Pasquale is a shopkeeper and mechanic encountered during Enzo's story. His shop also serves as a location for purchasing items and accessing car races in Free Ride mode.{% endblocktranslate %}</p>
+
+                    <h4>{% blocktranslate trimmed %}Known Connections{% endblocktranslate %}</h4>
+
+                    <p class="character-quote">{% blocktranslate trimmed %}Enzo Favara.{% endblocktranslate %}</p>
+
+                </div>
+
+                <div class="dossier-footer">
+                    <span>{% blocktranslate trimmed %}V.D. — ARCHIVE DIVISION{% endblocktranslate %}</span>
+                    <span>{% blocktranslate trimmed %}FILE 010{% endblocktranslate %}</span>
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- Источники информации о персонажах -->
+
+        <div class="history-sources">
+
+            <span>{% blocktranslate trimmed %}Character sources:{% endblocktranslate %}</span>
+
+            <a href="https://mafia.wiki.gg/wiki/Characters_in_Mafia%3A_The_Old_Country"
+               target="_blank"
+               rel="noopener noreferrer">{% blocktranslate trimmed %}Character Archive ↗{% endblocktranslate %}</a>
+
+            <a href="https://en.wikipedia.org/wiki/Mafia%3A_The_Old_Country"
+               target="_blank"
+               rel="noopener noreferrer">{% blocktranslate trimmed %}Story and Character Overview ↗{% endblocktranslate %}</a>
+
+            <a href="https://support.2k.com/hc/en-us/articles/46412050778003--Mafia-The-Old-Country-November-20-2025-Patch-Notes"
+               target="_blank"
+               rel="noopener noreferrer">{% blocktranslate trimmed %}Official Free Ride Patch Notes ↗{% endblocktranslate %}</a>
+
+        </div>
+
+        <div class="ornament archive-end">◆</div>
+
+    </section>
+
+
+    <!-- История разработки игры -->
+
+    <section class="game-history">
+
+        <h2>{% blocktranslate trimmed %}Behind the Game{% endblocktranslate %}</h2>
+
+        <p class="section-subtitle">{% blocktranslate trimmed %}Returning to the roots of organized crime{% endblocktranslate %}</p>
+
+        <article class="history-article">
+
+            <h3>{% blocktranslate trimmed %}Back to Sicily{% endblocktranslate %}</h3>
+
+            <p>{% blocktranslate trimmed %}Developed by Hangar 13 and published by 2K, Mafia: The Old Country was released on August 8, 2025, for PC, PlayStation 5 and Xbox Series X|S.{% endblocktranslate %}</p>
+
+            <p>{% blocktranslate trimmed %}Rather than continuing the American settings of the previous games, the studio chose to explore the origins of the Mafia through a story set in early twentieth-century Sicily.{% endblocktranslate %}</p>
+
+            <h3>{% blocktranslate trimmed %}A Return to Linear Storytelling{% endblocktranslate %}</h3>
+
+            <p>{% blocktranslate trimmed %}Unlike Mafia III, The Old Country was designed primarily as a linear, narrative-driven adventure. The campaign focuses on Enzo's personal journey rather than the conquest of an open-world city.{% endblocktranslate %}</p>
+
+            <h3>{% blocktranslate trimmed %}Connections to the Earlier Games{% endblocktranslate %}</h3>
+
+            <p>{% blocktranslate trimmed %}Although the story takes place before the events of the original Mafia, the game features familiar characters at earlier stages of their lives. These include Leo Galante and Giuseppe Palminteri.{% endblocktranslate %}</p>
+
+            <p>{% blocktranslate trimmed %}Their appearances establish connections between the Sicilian setting and the criminal organizations encountered in the later games.{% endblocktranslate %}</p>
+
+            <h3>{% blocktranslate trimmed %}Free Ride Update{% endblocktranslate %}</h3>
+
+            <p>{% blocktranslate trimmed %}On November 20, 2025, Hangar 13 released the Free Ride update, introducing racing and combat challenges, additional items, a photo mode and new gameplay options.{% endblocktranslate %}</p>
+
+            <p>{% blocktranslate trimmed %}The update expanded the activities available outside the main campaign without changing Enzo's original story.{% endblocktranslate %}</p>
+
+            <h3>{% blocktranslate trimmed %}Man of Honor{% endblocktranslate %}</h3>
+
+            <p>{% blocktranslate trimmed %}Released on August 14, 2026, the Man of Honor expansion introduced two additional story chapters featuring Enzo Favara and Ennio Salieri, alongside new content for Free Ride mode.{% endblocktranslate %}</p>
+
+            <p>{% blocktranslate trimmed %}The expansion explores an earlier period of Enzo's service to the Torrisi family and provides another connection to the original Mafia.{% endblocktranslate %}</p>
+
+
+            <!-- Источники истории разработки -->
+
+            <div class="history-sources">
+
+                <span>{% blocktranslate trimmed %}Development sources:{% endblocktranslate %}</span>
+
+                <a href="https://newsroom.2k.com/news/mafia-the-old-country-now-available-worldwide"
+                   target="_blank"
+                   rel="noopener noreferrer">{% blocktranslate trimmed %}2K — Official Release Announcement ↗{% endblocktranslate %}</a>
+
+                <a href="https://blog.playstation.com/2025/11/19/mafia-the-old-countrys-free-ride-update-launches-november-20"
+                   target="_blank"
+                   rel="noopener noreferrer">{% blocktranslate trimmed %}Hangar 13 — Free Ride Interview ↗{% endblocktranslate %}</a>
+
+                <a href="https://support.2k.com/hc/en-us/articles/52445578841619--Mafia-The-Old-Country-Free-Ride-FAQ"
+                   target="_blank"
+                   rel="noopener noreferrer">{% blocktranslate trimmed %}2K — Free Ride FAQ ↗{% endblocktranslate %}</a>
+
+                <a href="https://newsroom.2k.com/news/t/mafia"
+                   target="_blank"
+                   rel="noopener noreferrer">{% blocktranslate trimmed %}2K — Man of Honor Announcements ↗{% endblocktranslate %}</a>
+
+                <a href="https://steamcommunity.com/app/1941540/announcements/"
+                   target="_blank"
+                   rel="noopener noreferrer">{% blocktranslate trimmed %}Official Steam Announcements ↗{% endblocktranslate %}</a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Личный обзор автора -->
+
+        <article class="history-article personal-review">
+
+            <h3>{% blocktranslate trimmed %}My Personal Experience{% endblocktranslate %}</h3>
+
+            <p>{% blocktranslate trimmed %}Of all the games in the Mafia series, The Old Country ranks last for me. Its visuals are undeniably beautiful, but unfortunately, that is where most of my praise ends.{% endblocktranslate %}</p>
+
+            <p>{% blocktranslate trimmed %}I found the story predictable, unremarkable and far too short. The Man of Honor expansion did little to change my opinion. It felt extremely brief and offered nothing particularly meaningful to me.{% endblocktranslate %}</p>
+
+            <p>{% blocktranslate trimmed %}Optimization was another major disappointment. Even when playing on high-end computers at gaming clubs, I experienced severe performance issues while simply traveling between locations. What made this especially frustrating was that a considerable amount of time had already passed since release.{% endblocktranslate %}</p>
+
+            <p>{% blocktranslate trimmed %}The main reason I would recommend experiencing The Old Country is to learn more about the earlier lives of certain characters from the previous games. For longtime fans of the franchise, these connections may be worth exploring.{% endblocktranslate %}</p>
+
+            <p>{% blocktranslate trimmed %}However, I would not recommend approaching it with particularly high expectations. Despite its beautiful presentation, I found the overall experience genuinely boring and ultimately disappointing.{% endblocktranslate %}</p>
+
+
+            <!-- Забавный баг -->
+
+            <div class="bug-section">
+
+                <h3>{% blocktranslate trimmed %}When Mafia Goes Wrong{% endblocktranslate %}</h3>
+
+                <p class="bug-subtitle">{% blocktranslate trimmed %}Even the beautiful landscapes of Sicily cannot escape the occasional technical glitch.{% endblocktranslate %}</p>
+
+                <figure class="bug-screenshot">
+
+                    <img src="{% static 'pages/images/mafia_toc/bug1.jpg' %}"
+                         alt="{% blocktranslate trimmed %}Mafia The Old Country glitch{% endblocktranslate %}">
+
+                    <figcaption>{% blocktranslate trimmed %}The unexpected side of Valle Dorata{% endblocktranslate %}</figcaption>
+
+                </figure>
+
+            </div>
+
+
+            <!-- Подпись автора -->
+
+            <div class="review-signature">{% blocktranslate trimmed %}— Website creator{% endblocktranslate %}</div>
+
+        </article>
+
+{% include 'pages/game_resources.html' with speedrun_url='https://www.speedrun.com/Mafia_The_Old_Country' steam_id=1941540 pcwiki_url='https://www.pcgamingwiki.com/wiki/Mafia:_The_Old_Country' has_achievements=True only %}
+
+        <div class="ornament archive-end">◆</div>
+
+    </section>
+
+</div>
+{% include 'pages/comments.html' %}
+{% endblock %}

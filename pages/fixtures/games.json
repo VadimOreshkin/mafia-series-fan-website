@@ -1,0 +1,50 @@
+[
+{
+    "model": "pages.game",
+    "pk": 1,
+    "fields": {
+        "title": "Mafia",
+        "slug": "mafia"
+    }
+},
+{
+    "model": "pages.game",
+    "pk": 2,
+    "fields": {
+        "title": "Mafia: Definitive Edition",
+        "slug": "mafia_de"
+    }
+},
+{
+    "model": "pages.game",
+    "pk": 3,
+    "fields": {
+        "title": "Mafia II",
+        "slug": "mafia_ii"
+    }
+},
+{
+    "model": "pages.game",
+    "pk": 4,
+    "fields": {
+        "title": "Mafia II: Definitive Edition",
+        "slug": "mafia_ii_de"
+    }
+},
+{
+    "model": "pages.game",
+    "pk": 5,
+    "fields": {
+        "title": "Mafia III",
+        "slug": "mafia_iii"
+    }
+},
+{
+    "model": "pages.game",
+    "pk": 6,
+    "fields": {
+        "title": "Mafia: The Old Country",
+        "slug": "mafia_toc"
+    }
+}
+]

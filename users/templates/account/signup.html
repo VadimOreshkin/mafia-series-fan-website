@@ -1,0 +1,81 @@
+{% extends 'pages/base.html' %}
+{% load static i18n %}
+
+{% block title %}{% translate "Registration" %}{% endblock %}
+
+{% block content %}
+
+<main class="auth-page">
+
+    <div class="auth-container">
+
+        <h1>{% translate "Create an Account" %}</h1>
+
+        <p class="auth-subtitle">
+            {% translate "Join the legendary Mafia community." %}
+        </p>
+
+        {# Registration form / Форма регистрации #}
+        <form method="post"
+              action="{% url 'account_signup' %}"
+              class="auth-form">
+
+            {% csrf_token %}
+
+            {{ form.non_field_errors }}
+
+            {% for field in form %}
+                <div class="auth-field">
+
+                    {{ field.label_tag }}
+
+                    <div class="password-wrapper">
+                        {{ field }}
+
+                        {% if field.name == 'password1' or field.name == 'password2' %}
+                            {% include 'account/password_toggle.html' %}
+                        {% endif %}
+                    </div>
+
+                    {% if field.help_text %}
+                        <div class="auth-help">
+                            {{ field.help_text|safe }}
+                        </div>
+                    {% endif %}
+
+                    {{ field.errors }}
+
+                </div>
+            {% endfor %}
+
+            {# Redirect after registration / Перенаправление после регистрации #}
+            {% if redirect_field_value %}
+                <input type="hidden"
+                       name="{{ redirect_field_name }}"
+                       value="{{ redirect_field_value }}">
+            {% endif %}
+
+            <button type="submit" class="auth-submit">
+                {% translate "Create Account" %}
+            </button>
+
+        </form>
+
+        <div class="auth-divider"></div>
+
+        {# Login link / Ссылка на вход #}
+        <p class="auth-bottom">
+            {% translate "Already have an account?" %}
+
+            <a href="{% url 'account_login' %}">
+                {% translate "Sign In" %}
+            </a>
+        </p>
+
+    </div>
+
+</main>
+
+<script src="{% static 'pages/js/password.js' %}" defer></script>
+
+{% endblock %}

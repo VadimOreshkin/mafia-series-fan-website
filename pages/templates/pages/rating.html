@@ -1,0 +1,110 @@
+{% load static i18n %}
+
+<div class="game-rating" id="game-rating">
+
+    {# Community rating / Общая оценка игры #}
+    <div class="rating-item">
+        <span class="rating-label">
+            {% translate "Community rating" %}
+        </span>
+
+        <div class="rating-value">
+            <span class="rating-gold">★</span>
+
+            <strong id="rating-average">
+                {{ average|floatformat:1|default:"—" }}
+            </strong>
+
+            <span class="rating-max">/10</span>
+        </div>
+
+        <span class="rating-votes">
+            <span id="rating-total">{{ total }}</span>
+            {% translate "votes" %}
+        </span>
+    </div>
+
+    {# Personal rating / Личная оценка пользователя #}
+    <div class="rating-item">
+        <span class="rating-label">
+            {% translate "Your rating" %}
+        </span>
+
+        {% if user.is_authenticated %}
+
+            <button type="button"
+                    id="rating-toggle"
+                    class="rating-toggle"
+                    aria-expanded="false">
+
+                <span id="personal-star">
+                    {% if user_score %}★{% else %}☆{% endif %}
+                </span>
+
+                <span id="user-score">
+                    {% if user_score %}
+                        {{ user_score }}/10
+                    {% else %}
+                        {% translate "Rate" %}
+                    {% endif %}
+                </span>
+
+            </button>
+
+        {% else %}
+
+            <a class="rating-toggle"
+               href="{% url 'account_login' %}">
+                ☆ {% translate "Rate" %}
+            </a>
+
+        {% endif %}
+    </div>
+
+    {# Rating popup / Окно выставления оценки #}
+    {% if user.is_authenticated %}
+
+        <div class="rating-popup" id="rating-popup" hidden>
+
+            <div class="rating-popup-header">
+                <span>{% translate "Rate this game" %}</span>
+
+                <button type="button"
+                        id="rating-close"
+                        aria-label="{% translate 'Close' %}">
+                    ×
+                </button>
+            </div>
+
+            <form id="rating-form"
+                  action="{% url 'rate_game' game.slug %}"
+                  method="post"
+                  data-user-score="{{ user_score|default:'0' }}"
+                  data-error="{% translate 'Could not save rating' %}">
+
+                {% csrf_token %}
+
+                <div class="rating-stars">
+                    {% for number in "1234567890" %}
+                        <button type="button"
+                                data-score="{{ forloop.counter }}"
+                                aria-label="{{ forloop.counter }}/10">
+
+                            <span class="star-symbol">☆</span>
+                            <small>{{ forloop.counter }}</small>
+
+                        </button>
+                    {% endfor %}
+                </div>
+
+            </form>
+
+        </div>
+
+    {% endif %}
+
+</div>
+
+{% if user.is_authenticated %}
+    <script src="{% static 'pages/js/rating.js' %}" defer></script>
+{% endif %}

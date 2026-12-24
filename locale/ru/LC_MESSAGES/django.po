@@ -1,0 +1,1767 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Mafia Series Fan Website"
+msgstr "Фан-сайт по серии видеоигр Mafia"
+
+msgid "Register"
+msgstr "Регистрация"
+
+msgid "Sign In"
+msgstr "Войти"
+
+msgid "Welcome to the World of Mafia"
+msgstr "Добро пожаловать в мир «Mafia»"
+
+msgid "An unofficial fan website dedicated to the legendary Mafia game series."
+msgstr "Неофициальный фан-сайт, посвящённый легендарной серии игр Mafia."
+
+msgid "About the Mafia Series"
+msgstr "О серии Mafia"
+
+msgid "Mafia is an acclaimed series of action-adventure video games that immerses players in the world of organized crime, exploring stories of loyalty, ambition, betrayal, and power across different historical eras."
+msgstr "Mafia — признанная серия приключенческих экшенов, погружающая игроков в мир организованной преступности и рассказывающая истории о верности, амбициях, предательстве и власти в разные исторические эпохи."
+
+msgid "The franchise began in 2002 with Mafia: The City of Lost Heaven, developed by the Czech studio Illusion Softworks. Over the years, the series has evolved through the work of 2K Czech and Hangar 13, earning recognition for its cinematic storytelling, unforgettable characters, and richly detailed historical settings."
+msgstr "История серии началась в 2002 году с выхода Mafia: The City of Lost Heaven, разработанной чешской студией Illusion Softworks. На протяжении многих лет серия развивалась благодаря работе 2K Czech и Hangar 13, завоевав признание за кинематографичное повествование, незабываемых персонажей и детально воссозданные исторические эпохи."
+
+msgid "Learn more about the Mafia series"
+msgstr "Узнать больше о серии Mafia"
+
+msgid "Designed and developed by Vadim Oreshkin"
+msgstr "Дизайн и разработка — Вадим Орешкин"
+
+msgid "An independent, unofficial fan website dedicated to the Mafia franchise."
+msgstr "Независимый неофициальный фан-сайт, посвящённый серии Mafia."
+
+msgid "This website is not affiliated with or endorsed by 2K, Hangar 13, or Take-Two Interactive."
+msgstr "Данный сайт не связан с компаниями 2K, Hangar 13 или Take-Two Interactive и не имеет их официального одобрения."
+
+msgid "All game titles, trademarks, logos, and artwork belong to their respective rights holders."
+msgstr "Все названия игр, товарные знаки, логотипы и изображения принадлежат их законным правообладателям."
+
+msgid "Activation failed!"
+msgstr "Ошибка активации!"
+
+msgid "Account activated!"
+msgstr "Аккаунт активирован!"
+
+msgid "Activation email requested!"
+msgstr "Письмо активации запрошено!"
+
+msgid "Registration successful!"
+msgstr "Регистрация прошла успешно!"
+
+msgid "Close notification"
+msgstr "Закрыть уведомление"
+
+msgid "Back to Home"
+msgstr "На главную"
+
+msgid "Registration"
+msgstr "Регистрация"
+
+msgid "Create an Account"
+msgstr "Создать аккаунт"
+
+msgid "Join the legendary Mafia community."
+msgstr "Присоединяйтесь к сообществу поклонников легендарной серии Mafia."
+
+msgid "Create Account"
+msgstr "Создать аккаунт"
+
+msgid "Already have an account?"
+msgstr "Уже есть аккаунт?"
+
+msgid "Didn't receive an email?"
+msgstr "Не получили письмо?"
+
+msgid "Resend activation email"
+msgstr "Отправить повторно"
+
+msgid "Show password"
+msgstr "Показать пароль"
+
+msgid "Hide password"
+msgstr "Скрыть пароль"
+
+msgid "Resend Activation"
+msgstr "Повторная активация"
+
+msgid "Didn't receive your activation email? Request a new one below."
+msgstr "Не получили письмо для активации аккаунта? Запросите новое письмо ниже."
+
+msgid "Resend Email"
+msgstr "Отправить письмо повторно"
+
+msgid "Back to Registration"
+msgstr "Вернуться к регистрации"
+
+msgid "Activate your Mafia Fan account"
+msgstr "Активация аккаунта на фан-сайте Mafia"
+
+msgid "Welcome, %(username)s!\n\nActivate your account: %(activation_url)s"
+msgstr "Добро пожаловать, %(username)s!\n\nАктивируйте свой аккаунт: %(activation_url)s"
+
+msgid "Please check your email to activate your account."
+msgstr "Проверьте свою электронную почту для активации аккаунта."
+
+msgid "Invalid activation link."
+msgstr "Недействительная ссылка активации."
+
+msgid "Your email has been verified. You can now sign in."
+msgstr "Ваша электронная почта подтверждена. Теперь вы можете войти в аккаунт."
+
+msgid "Invalid or expired activation link."
+msgstr "Ссылка активации недействительна или срок её действия истёк."
+
+msgid "If an inactive account exists, an activation email has been sent."
+msgstr "Если неактивированный аккаунт существует, письмо для активации будет отправлено."
+
+msgid "Beyond the Game"
+msgstr "За пределами игры"
+
+msgid "Explore more of the Mafia community."
+msgstr "Откройте для себя больше возможностей сообщества Mafia."
+
+msgid "World Records & Speedruns"
+msgstr "Мировые рекорды и спидраны"
+
+msgid "Discover world records, speedrunning categories and competitive playthroughs."
+msgstr "Мировые рекорды, категории скоростного прохождения и соревнования между игроками."
+
+msgid "Community Guides"
+msgstr "Руководства сообщества"
+
+msgid "Walkthroughs, collectibles, secrets and useful gameplay tips."
+msgstr "Прохождения, коллекционные предметы, секреты и полезные игровые советы."
+
+msgid "Steam Community Guides"
+msgstr "Руководства Steam"
+
+msgid "Achievement Hunting"
+msgstr "Охота за достижениями"
+
+msgid "Explore achievements and challenges on your way to 100%% completion."
+msgstr "Изучайте достижения и испытания на пути к прохождению игры на 100%%."
+
+msgid "Steam Achievements"
+msgstr "Достижения Steam"
+
+msgid "Mods & Technical Fixes"
+msgstr "Моды и технические исправления"
+
+msgid "Discover technical solutions, compatibility improvements and community modifications."
+msgstr "Технические решения, улучшения совместимости и модификации от сообщества."
+
+msgid "Mafia: The City of Lost Heaven Fan Website"
+msgstr "Фан-сайт Mafia: The City of Lost Heaven"
+
+msgid "Lost Heaven, 1930s"
+msgstr "Лост-Хэвен, 1930-е годы"
+
+msgid "Set in the fictional city of Lost Heaven during the 1930s, Mafia tells the story of Thomas Angelo, a taxi driver whose life changes forever when he becomes involved with the Salieri crime family."
+msgstr "Действие Mafia разворачивается в вымышленном городе Лост-Хэвен в 1930-е годы. Игра рассказывает историю Томаса Анджело, таксиста, чья жизнь навсегда меняется после знакомства с преступной семьёй Сальери."
+
+msgid "Character Dossiers"
+msgstr "Досье персонажей"
+
+msgid "Lost Heaven Police Department · Classified Archives"
+msgstr "Полицейское управление Лост-Хэвена · Секретные архивы"
+
+msgid "CASE FILE № 001"
+msgstr "ДЕЛО № 001"
+
+msgid "CONFIDENTIAL"
+msgstr "КОНФИДЕНЦИАЛЬНО"
+
+msgid "Thomas Angelo"
+msgstr "Томас Анджело"
+
+msgid "Alias:"
+msgstr "Псевдоним:"
+
+msgid "Tommy"
+msgstr "Томми"
+
+msgid "Occupation:"
+msgstr "Род деятельности:"
+
+msgid "Taxi driver / Mobster"
+msgstr "Таксист / Мафиози"
+
+msgid "Affiliation:"
+msgstr "Принадлежность:"
+
+msgid "Salieri crime family"
+msgstr "Преступная семья Сальери"
+
+msgid "Role:"
+msgstr "Роль:"
+
+msgid "Protagonist"
+msgstr "Главный герой"
+
+msgid "● SUBJECT UNDER INVESTIGATION"
+msgstr "● ОБЪЕКТ РАССЛЕДОВАНИЯ"
+
+msgid "Personal History"
+msgstr "Биография"
+
+msgid "A taxi driver in Lost Heaven whose ordinary life changes after an encounter with Paulie and Sam. Drawn into organized crime, Tommy gradually begins to question the price of loyalty, wealth and power."
+msgstr "Обычная жизнь таксиста из Лост-Хэвена меняется после встречи с Поли и Сэмом. Оказавшись в мире организованной преступности, Томми постепенно начинает задумываться о цене верности, богатства и власти."
+
+msgid "Memorable Quote"
+msgstr "Запоминающаяся цитата"
+
+msgid "“I think it's important to keep a balance in things.”"
+msgstr "«Думаю, важно во всём соблюдать баланс»."
+
+msgid "L.H.P.D. — ARCHIVE DIVISION"
+msgstr "ПОЛИЦИЯ ЛОСТ-ХЭВЕНА — АРХИВНЫЙ ОТДЕЛ"
+
+msgid "FILE 001"
+msgstr "ДЕЛО 001"
+
+msgid "CASE FILE № 002"
+msgstr "ДЕЛО № 002"
+
+msgid "Paulie"
+msgstr "Поли"
+
+msgid "Mobster"
+msgstr "Мафиози"
+
+msgid "Associates:"
+msgstr "Сообщники:"
+
+msgid "Tommy, Sam"
+msgstr "Томми, Сэм"
+
+msgid "Close companion"
+msgstr "Близкий товарищ"
+
+msgid "Raised on the streets, Paulie found a place within Salieri's organization. His unpredictable temperament contrasts with his sense of humor and close friendship with Tommy."
+msgstr "Выросший на улицах Поли нашёл своё место в организации Сальери. Его непредсказуемый характер контрастирует с чувством юмора и крепкой дружбой с Томми."
+
+msgid "“This is the life. Total ease, countryside, no stress.”"
+msgstr "«Вот это жизнь. Полный покой, природа, никакого стресса»."
+
+msgid "FILE 002"
+msgstr "ДЕЛО 002"
+
+msgid "CASE FILE № 003"
+msgstr "ДЕЛО № 003"
+
+msgid "Sam"
+msgstr "Сэм"
+
+msgid "Tommy, Paulie"
+msgstr "Томми, Поли"
+
+msgid "Trusted associate"
+msgstr "Доверенный соратник"
+
+msgid "Sam is an established member of Salieri's organization. Alongside Paulie, he introduces Tommy to the criminal world. His reserved nature contrasts with Paulie's impulsive personality."
+msgstr "Сэм — опытный член организации Сальери. Вместе с Поли он знакомит Томми с преступным миром. Его сдержанность контрастирует с импульсивным характером Поли."
+
+msgid "“Friendship ain't worth shit!”"
+msgstr "«Дружба ни черта не стоит!»"
+
+msgid "FILE 003"
+msgstr "ДЕЛО 003"
+
+msgid "CASE FILE № 004"
+msgstr "ДЕЛО № 004"
+
+msgid "Don Salieri"
+msgstr "Дон Сальери"
+
+msgid "Crime boss"
+msgstr "Криминальный авторитет"
+
+msgid "Rival:"
+msgstr "Соперник:"
+
+msgid "Don Morello"
+msgstr "Дон Морелло"
+
+msgid "Family leader"
+msgstr "Глава семьи"
+
+msgid "● HIGH-PRIORITY SUBJECT"
+msgstr "● ПРИОРИТЕТНЫЙ ОБЪЕКТ"
+
+msgid "The head of one of Lost Heaven's major criminal organizations. Salieri presents himself as a reasonable businessman, but demands obedience from his men. His rivalry with Morello shapes much of the city's criminal conflict."
+msgstr "Глава одной из крупнейших преступных организаций Лост-Хэвена. Сальери преподносит себя как рассудительного бизнесмена, но требует от своих людей повиновения. Его соперничество с Морелло во многом определяет криминальный конфликт города."
+
+msgid "“We're one big family here.”"
+msgstr "«Мы здесь одна большая семья»."
+
+msgid "FILE 004"
+msgstr "ДЕЛО 004"
+
+msgid "CASE FILE № 005"
+msgstr "ДЕЛО № 005"
+
+msgid "Frank Colletti"
+msgstr "Фрэнк Коллетти"
+
+msgid "Consigliere"
+msgstr "Консильери"
+
+msgid "Associate:"
+msgstr "Соратник:"
+
+msgid "Trusted adviser"
+msgstr "Доверенный советник"
+
+msgid "Salieri's longtime friend and trusted adviser. Frank oversees the organization's business affairs and provides guidance to its members. His responsibilities place him in a difficult position between personal and criminal loyalties."
+msgstr "Давний друг и доверенный советник Сальери. Фрэнк руководит делами организации и даёт советы её членам. Его обязанности ставят его перед трудным выбором между личной преданностью и верностью преступной семье."
+
+msgid "“It's good that we're cleaning up the streets.”"
+msgstr "«Хорошо, что мы очищаем улицы»."
+
+msgid "FILE 005"
+msgstr "ДЕЛО 005"
+
+msgid "CASE FILE № 006"
+msgstr "ДЕЛО № 006"
+
+msgid "Sarah"
+msgstr "Сара"
+
+msgid "Father:"
+msgstr "Отец:"
+
+msgid "Luigi"
+msgstr "Луиджи"
+
+msgid "Spouse:"
+msgstr "Супруг:"
+
+msgid "Residence:"
+msgstr "Место жительства:"
+
+msgid "Lost Heaven"
+msgstr "Лост-Хэвен"
+
+msgid "Supporting character"
+msgstr "Второстепенный персонаж"
+
+msgid "● CIVILIAN — RELATED PERSON"
+msgstr "● ГРАЖДАНСКОЕ ЛИЦО — СВЯЗАННОЕ ЛИЦО"
+
+msgid "The daughter of Luigi, the bartender at Salieri's establishment. Sarah becomes an important part of Tommy's personal life. Their relationship represents the possibility of a life beyond organized crime."
+msgstr "Дочь Луиджи, бармена в заведении Сальери. Сара становится важной частью личной жизни Томми. Их отношения олицетворяют возможность жизни за пределами преступного мира."
+
+msgid "“Well, I think you're a very good bad man...”"
+msgstr "«Ну, по-моему, ты очень хороший плохой парень…»"
+
+msgid "FILE 006"
+msgstr "ДЕЛО 006"
+
+msgid "CASE FILE № 007"
+msgstr "ДЕЛО № 007"
+
+msgid "Morello crime family"
+msgstr "Преступная семья Морелло"
+
+msgid "Main antagonist"
+msgstr "Главный антагонист"
+
+msgid "A powerful and ruthless crime boss who controls a significant part of Lost Heaven. Once an associate of Salieri, Morello becomes his greatest rival. His ambition and violent methods fuel the conflict between the city's two criminal families."
+msgstr "Влиятельный и безжалостный криминальный авторитет, контролирующий значительную часть Лост-Хэвена. Некогда соратник Сальери, Морелло становится его главным соперником. Его амбиции и жестокие методы разжигают конфликт между двумя преступными семьями города."
+
+msgid "Character Profile"
+msgstr "Характеристика персонажа"
+
+msgid "Ruthless, ambitious and driven by power."
+msgstr "Безжалостный, амбициозный и одержимый властью."
+
+msgid "FILE 007"
+msgstr "ДЕЛО 007"
+
+msgid "CASE FILE № 008"
+msgstr "ДЕЛО № 008"
+
+msgid "Detective Norman"
+msgstr "Детектив Норман"
+
+msgid "Police detective"
+msgstr "Полицейский детектив"
+
+msgid "Law enforcement"
+msgstr "Правоохранительные органы"
+
+msgid "Contact:"
+msgstr "Контакт:"
+
+msgid "Investigator"
+msgstr "Следователь"
+
+msgid "● LAW ENFORCEMENT OFFICER"
+msgstr "● СОТРУДНИК ПРАВООХРАНИТЕЛЬНЫХ ОРГАНОВ"
+
+msgid "A police detective who meets Thomas Angelo in 1938 to hear his testimony. Their conversation forms the narrative framework of the game, revealing Tommy's experiences within the Salieri crime family."
+msgstr "Полицейский детектив, который встречается с Томасом Анджело в 1938 году, чтобы выслушать его показания. Их разговор служит основой повествования игры, раскрывая историю Томми в преступной семье Сальери."
+
+msgid "Professional, skeptical and determined to uncover the truth."
+msgstr "Профессиональный, скептичный и решительно настроенный выяснить правду."
+
+msgid "FILE 008"
+msgstr "ДЕЛО 008"
+
+msgid "Behind the Game"
+msgstr "За кулисами игры"
+
+msgid "The story behind a masterpiece"
+msgstr "История создания шедевра"
+
+msgid "The Birth of Mafia"
+msgstr "Рождение Mafia"
+
+msgid "The story of Mafia began in 1998 at the Czech development studio Illusion Softworks. A small team of five developers initially experimented with a fantasy role-playing game before turning their attention to a crime-themed project."
+msgstr "История Mafia началась в 1998 году в чешской студии Illusion Softworks. Небольшая команда из пяти разработчиков первоначально экспериментировала с фэнтезийной ролевой игрой, прежде чем переключиться на проект криминальной тематики."
+
+msgid "Early concepts featured a police officer as the main character. However, writer and director Daniel Vávra proposed telling the story from the perspective of a gangster instead. Inspired by classic crime cinema, this idea became the foundation of Mafia."
+msgstr "В ранних концепциях главным героем был полицейский. Однако сценарист и режиссёр Даниэль Вавра предложил рассказать историю от лица гангстера. Вдохновлённая классическим криминальным кино, эта идея легла в основу Mafia."
+
+msgid "Behind the Development"
+msgstr "За кулисами разработки"
+
+msgid "Creating Lost Heaven was an ambitious technical challenge. The developers replaced their original game engine with LS3D, allowing them to build a more detailed and convincing urban environment."
+msgstr "Создание Лост-Хэвена стало амбициозной технической задачей. Разработчики заменили первоначальный игровой движок на LS3D, что позволило создать более детализированную и убедительную городскую среду."
+
+msgid "Development lasted nearly five years, during which the team expanded to approximately forty people. Even preparing a stable demonstration for E3 in 2001 required considerable effort."
+msgstr "Разработка продолжалась почти пять лет, за которые команда выросла примерно до сорока человек. Даже подготовка стабильной демонстрационной версии для E3 в 2001 году потребовала значительных усилий."
+
+msgid "The Legacy"
+msgstr "Наследие"
+
+msgid "Released in 2002, Mafia distinguished itself through cinematic storytelling, historical atmosphere and memorable characters. Rather than simply presenting a criminal adventure, the game explored ambition, loyalty and the consequences of personal choices."
+msgstr "Вышедшая в 2002 году Mafia выделялась кинематографичным повествованием, исторической атмосферой и запоминающимися персонажами. Вместо простого криминального приключения игра исследовала амбиции, верность и последствия личного выбора."
+
+msgid "Its success established the foundation for an entire franchise and remains an important chapter in the history of Czech game development."
+msgstr "Её успех заложил основу целой серии игр и остаётся важной главой в истории чешской игровой индустрии."
+
+msgid "Historical Sources:"
+msgstr "Исторические источники:"
+
+msgid "Developer Retrospective ↗"
+msgstr "Воспоминания разработчика ↗"
+
+msgid "Developer Diary, 2001 ↗"
+msgstr "Дневник разработчиков, 2001 ↗"
+
+msgid "Original Game Credits ↗"
+msgstr "Титры оригинальной игры ↗"
+
+msgid "My Personal Experience"
+msgstr "Мои личные впечатления"
+
+msgid "I first discovered Mafia around 2016, watching reviews on YouTube before eventually playing the game myself."
+msgstr "Впервые я познакомился с Mafia примерно в 2016 году, когда смотрел обзоры на YouTube, а затем и сам прошёл игру."
+
+msgid "The story left a lasting impression on me, and I still consider it one of the strongest in the entire series. I love almost everything about this game, from the atmosphere of Lost Heaven to the experience of driving its classic cars."
+msgstr "Сюжет оставил у меня неизгладимое впечатление, и я до сих пор считаю его одним из сильнейших во всей серии. Мне нравится практически всё в этой игре: от атмосферы Лост-Хэвена до управления классическими автомобилями."
+
+msgid "However, I absolutely hate the shooting controls. I've also encountered a few bugs and glitches, but none of them seriously affected my experience. Some were actually quite entertaining."
+msgstr "Однако управление при стрельбе я просто ненавижу. Мне также встречались некоторые баги и глюки, но ни один из них серьёзно не испортил впечатления от игры. Некоторые даже оказались довольно забавными."
+
+msgid "When Mafia Goes Wrong"
+msgstr "Когда в Mafia что-то идёт не так"
+
+msgid "Even masterpieces have their funny moments."
+msgstr "Даже у шедевров бывают забавные моменты."
+
+msgid "A funny moment in Lost Heaven"
+msgstr "Забавный момент в Лост-Хэвене"
+
+msgid "— Website creator"
+msgstr "— Создатель сайта"
+
+msgid "Mafia 2002 funny glitch"
+msgstr "Забавный баг в Mafia 2002"
+
+msgid "Lost Heaven, reimagined"
+msgstr "Лост-Хэвен в новом облике"
+
+msgid "A complete remake of the legendary 2002 game, Mafia: Definitive Edition brings players back to the streets of Lost Heaven during the Prohibition era. Experience the rise and fall of Thomas Angelo through a reimagined story, modern gameplay and a beautifully recreated city."
+msgstr "Полноценный ремейк легендарной игры 2002 года возвращает игроков на улицы Лост-Хэвена эпохи сухого закона. Переживите взлёт и падение Томаса Анджело в переосмысленной истории с современным игровым процессом и великолепно воссозданным городом."
+
+msgid "A hardworking taxi driver whose unexpected encounter with two gangsters changes his life. As Tommy becomes involved with the Salieri family, he struggles to balance loyalty, ambition and his responsibilities to his own family."
+msgstr "Трудолюбивый таксист, чью жизнь меняет неожиданная встреча с двумя гангстерами. Вступив в семью Сальери, Томми пытается найти баланс между верностью, амбициями и обязанностями перед собственной семьёй."
+
+msgid "Loyal, resourceful and increasingly conflicted about his criminal life."
+msgstr "Верный, находчивый и всё чаще сомневающийся в выбранном преступном пути."
+
+msgid "Close friend"
+msgstr "Близкий друг"
+
+msgid "An energetic and outspoken member of the Salieri family. Paulie develops a close friendship with Tommy, but his desire for financial independence eventually leads him toward increasingly dangerous decisions."
+msgstr "Энергичный и прямолинейный член семьи Сальери. Поли сближается с Томми, но стремление к финансовой независимости со временем подталкивает его ко всё более опасным решениям."
+
+msgid "Humorous, impulsive and dissatisfied with his position in the family."
+msgstr "Обладает чувством юмора, импульсивен и недоволен своим положением в семье."
+
+msgid "Tommy and Paulie"
+msgstr "Томми и Поли"
+
+msgid "Trusted enforcer"
+msgstr "Доверенный исполнитель"
+
+msgid "A composed and dependable member of the Salieri family. Unlike Paulie, Sam places considerable importance on discipline and loyalty to the organization, even when friendship is put at risk."
+msgstr "Спокойный и надёжный член семьи Сальери. В отличие от Поли, Сэм придаёт большое значение дисциплине и верности организации, даже когда под угрозой оказывается дружба."
+
+msgid "Reserved, calculating and devoted to the criminal organization."
+msgstr "Сдержанный, расчётливый и преданный преступной организации."
+
+msgid "The influential leader of one of Lost Heaven's major criminal organizations. Salieri presents himself as a man of principles and family values, but his pursuit of power reveals a far more ruthless personality."
+msgstr "Влиятельный глава одной из крупнейших преступных организаций Лост-Хэвена. Сальери представляет себя человеком принципов и семейных ценностей, однако его стремление к власти раскрывает куда более безжалостную натуру."
+
+msgid "Charismatic, authoritative and unforgiving toward betrayal."
+msgstr "Харизматичный, властный и не прощающий предательства."
+
+msgid "Specialty:"
+msgstr "Специализация:"
+
+msgid "Financial affairs"
+msgstr "Финансовые дела"
+
+msgid "Salieri's longtime friend and trusted adviser, responsible for important financial and organizational matters. Frank's devotion to his wife and daughter eventually conflicts with his obligations to the crime family."
+msgstr "Давний друг и доверенный советник Сальери, отвечающий за важные финансовые и организационные вопросы. Преданность Фрэнка жене и дочери со временем вступает в противоречие с его обязательствами перед преступной семьёй."
+
+msgid "Intelligent, cautious and deeply devoted to his family."
+msgstr "Умный, осторожный и глубоко преданный своей семье."
+
+msgid "Bar worker"
+msgstr "Работница бара"
+
+msgid "Family member"
+msgstr "Член семьи"
+
+msgid "● CIVILIAN"
+msgstr "● ГРАЖДАНСКОЕ ЛИЦО"
+
+msgid "The daughter of Luigi, who works at Salieri's bar. Sarah develops a relationship with Tommy and becomes an important part of his life. The remake gives her a more prominent role in Tommy's personal story."
+msgstr "Дочь Луиджи, работающего в баре Сальери. Сара сближается с Томми и становится важной частью его жизни. В ремейке ей отведена более заметная роль в личной истории Томми."
+
+msgid "Independent, outspoken and protective of the people she loves."
+msgstr "Независимая, прямолинейная и готовая защищать близких."
+
+msgid "A powerful criminal leader whose influence extends throughout Lost Heaven. Morello's aggressive methods and rivalry with Salieri lead the city's two major crime families into an escalating conflict."
+msgstr "Влиятельный преступный лидер, чья власть распространяется по всему Лост-Хэвену. Агрессивные методы Морелло и соперничество с Сальери приводят две крупнейшие преступные семьи города к обострению конфликта."
+
+msgid "Intimidating, aggressive and determined to maintain his power."
+msgstr "Грозный, агрессивный и решительно настроенный сохранить свою власть."
+
+msgid "A detective who meets Tommy in 1938 to hear his account of life within the Salieri family. Their conversation provides the narrative framework for the story and Tommy's attempt to protect his family."
+msgstr "Детектив, который встречается с Томми в 1938 году, чтобы выслушать его рассказ о жизни в семье Сальери. Их беседа становится основой повествования и раскрывает попытку Томми защитить свою семью."
+
+msgid "Skeptical, observant and focused on obtaining valuable testimony."
+msgstr "Скептичный, наблюдательный и нацеленный на получение ценных показаний."
+
+msgid "Reimagining a legendary classic"
+msgstr "Переосмысление легендарной классики"
+
+msgid "The Return of Mafia"
+msgstr "Возвращение Mafia"
+
+msgid "Eighteen years after the release of the original Mafia, Hangar 13 brought the story of Thomas Angelo back to modern gaming platforms. Released on September 25, 2020, Mafia: Definitive Edition was a full remake rather than a traditional graphical remaster."
+msgstr "Спустя восемнадцать лет после выхода оригинальной Mafia студия Hangar 13 вернула историю Томаса Анджело на современные игровые платформы. Вышедшая 25 сентября 2020 года Mafia: Definitive Edition стала полноценным ремейком, а не обычным графическим ремастером."
+
+msgid "Rebuilding Lost Heaven"
+msgstr "Воссоздание Лост-Хэвена"
+
+msgid "The developers recreated Lost Heaven with modern graphics, redesigned environments, new character models and updated gameplay mechanics. The city retained its distinctive 1930s atmosphere while benefiting from modern lighting, detailed architecture and improved vehicle handling."
+msgstr "Разработчики воссоздали Лост-Хэвен с современной графикой, переработанным окружением, новыми моделями персонажей и обновлёнными игровыми механиками. Город сохранил характерную атмосферу 1930-х годов, получив современное освещение, детализированную архитектуру и улучшенное управление автомобилями."
+
+msgid "The remake also introduced newly recorded dialogue, cinematic performances and expanded character interactions. While the central story remained recognizable, several scenes and missions were reimagined for a modern audience."
+msgstr "В ремейке также появились заново записанные диалоги, кинематографичные актёрские работы и расширенное взаимодействие персонажей. Основная история осталась узнаваемой, но некоторые сцены и миссии были переосмыслены для современной аудитории."
+
+msgid "A New Generation of Players"
+msgstr "Новое поколение игроков"
+
+msgid "Mafia: Definitive Edition was released as part of Mafia: Trilogy, alongside definitive editions of Mafia II and Mafia III. It gave longtime fans an opportunity to revisit Lost Heaven while introducing the original story to a new generation of players."
+msgstr "Mafia: Definitive Edition вышла в составе Mafia: Trilogy вместе с обновлёнными изданиями Mafia II и Mafia III. Она позволила давним поклонникам вновь посетить Лост-Хэвен и познакомила новое поколение игроков с оригинальной историей."
+
+msgid "Further reading:"
+msgstr "Дополнительные материалы:"
+
+msgid "Official Mafia Website ↗"
+msgstr "Официальный сайт Mafia ↗"
+
+msgid "Official Steam Page ↗"
+msgstr "Официальная страница в Steam ↗"
+
+msgid "I first played Mafia: Definitive Edition in 2020, the year of its release, and I was absolutely blown away. I was particularly impressed by the beautifully recreated city of Lost Heaven, the driving experience, and the outstanding animations."
+msgstr "Впервые я сыграл в Mafia: Definitive Edition в 2020 году, в год её выхода, и был в полном восторге. Особенно меня впечатлили великолепно воссозданный Лост-Хэвен, управление автомобилями и потрясающие анимации."
+
+msgid "Although the city looks incredible, it sometimes feels a little empty. I also really appreciate the addition of achievements, as collecting them is something I genuinely enjoy."
+msgstr "Хотя город выглядит невероятно красиво, порой он кажется немного пустым. Мне также очень понравилось появление достижений, ведь я действительно люблю их собирать."
+
+msgid "Over the years, I have encountered only one notable glitch: I accidentally ended up outside the map. However, it happened just once throughout all my years of playing."
+msgstr "За все эти годы я столкнулся лишь с одним заметным багом: случайно оказался за пределами карты. Впрочем, за всё время игры это произошло всего один раз."
+
+msgid "In my opinion, Mafia: Definitive Edition is every bit as good as the original. It is an excellent remake that deserves the attention of both longtime fans and newcomers."
+msgstr "На мой взгляд, Mafia: Definitive Edition ничуть не уступает оригиналу. Это отличный ремейк, заслуживающий внимания как давних поклонников, так и новичков."
+
+msgid "Sometimes the streets of Lost Heaven lead a little further than intended."
+msgstr "Иногда улицы Лост-Хэвена ведут немного дальше, чем задумывалось."
+
+msgid "An unexpected moment in Lost Heaven"
+msgstr "Неожиданный момент в Лост-Хэвене"
+
+msgid "Lost Heaven in Mafia Definitive Edition"
+msgstr "Лост-Хэвен в Mafia: Definitive Edition"
+
+msgid "Mafia Definitive Edition glitch"
+msgstr "Баг в Mafia: Definitive Edition"
+
+msgid "Mafia: Definitive Edition Fan Website"
+msgstr "Фан-сайт Mafia: Definitive Edition"
+
+msgid "Mafia II Classic Fan Website"
+msgstr "Фан-сайт Mafia II Classic"
+
+msgid "Empire Bay in Mafia II"
+msgstr "Эмпайр-Бэй в Mafia II"
+
+msgid "Vito Scaletta"
+msgstr "Вито Скалетта"
+
+msgid "Joe Barbaro"
+msgstr "Джо Барбаро"
+
+msgid "Henry Tomasino"
+msgstr "Генри Томасино"
+
+msgid "Leo Galante"
+msgstr "Лео Галанте"
+
+msgid "Carlo Falcone"
+msgstr "Карло Фальконе"
+
+msgid "Eddie Scarpa"
+msgstr "Эдди Скарпа"
+
+msgid "Alberto Clemente"
+msgstr "Альберто Клементе"
+
+msgid "Frank Vinci"
+msgstr "Фрэнк Винчи"
+
+msgid "Derek Pappalardo"
+msgstr "Дерек Паппалардо"
+
+msgid "Steve Coyne"
+msgstr "Стив Койн"
+
+msgid "Marty Santorelli"
+msgstr "Марти Санторелли"
+
+msgid "Francesca Scaletta"
+msgstr "Франческа Скалетта"
+
+msgid "Mafia II glitch"
+msgstr "Баг в Mafia II"
+
+msgid "Empire Bay, 1940s–1950s"
+msgstr "Эмпайр-Бэй, 1940–1950-е годы"
+
+msgid "Set in the fictional American city of Empire Bay, Mafia II follows Vito Scaletta, a young Sicilian immigrant who becomes involved in organized crime alongside his childhood friend Joe Barbaro. Against the backdrop of the 1940s and 1950s, the game explores friendship, ambition, loyalty and the price of pursuing the American Dream."
+msgstr "Действие Mafia II разворачивается в вымышленном американском городе Эмпайр-Бэй. В центре истории — Вито Скалетта, молодой сицилийский иммигрант, который вместе с другом детства Джо Барбаро оказывается в мире организованной преступности. На фоне событий 1940-х и 1950-х годов игра рассказывает о дружбе, амбициях, верности и цене погони за американской мечтой."
+
+msgid "Empire Bay Police Department · Classified Archives"
+msgstr "Полицейское управление Эмпайр-Бэй · Секретные архивы"
+
+msgid "Origin:"
+msgstr "Происхождение:"
+
+msgid "Sicily, Italy"
+msgstr "Сицилия, Италия"
+
+msgid "Falcone family"
+msgstr "Семья Фальконе"
+
+msgid "Vito immigrated to America as a child. After serving in the U.S. Army during World War II, he returns to Empire Bay and enters organized crime with Joe."
+msgstr "Вито переехал в Америку ещё ребёнком. После службы в армии США во время Второй мировой войны он возвращается в Эмпайр-Бэй и вместе с Джо вступает на преступный путь."
+
+msgid "Known Associates"
+msgstr "Известные связи"
+
+msgid "Joe Barbaro, Henry Tomasino, Leo Galante."
+msgstr "Джо Барбаро, Генри Томасино, Лео Галанте."
+
+msgid "E.B.P.D. — ARCHIVE DIVISION"
+msgstr "ПОЛИЦИЯ ЭМПАЙР-БЭЙ — АРХИВНЫЙ ОТДЕЛ"
+
+msgid "Joey"
+msgstr "Джоуи"
+
+msgid "Vito's closest friend"
+msgstr "Ближайший друг Вито"
+
+msgid "Joe and Vito grew up together in Empire Bay. Their involvement in petty crime eventually developed into a career within the city's criminal organizations."
+msgstr "Джо и Вито выросли вместе в Эмпайр-Бэй. Начав с мелких преступлений, они постепенно сделали карьеру в криминальных организациях города."
+
+msgid "Vito Scaletta, Henry Tomasino, Marty Santorelli."
+msgstr "Вито Скалетта, Генри Томасино, Марти Санторелли."
+
+msgid "Clemente / Falcone"
+msgstr "Клементе / Фальконе"
+
+msgid "Criminal associate"
+msgstr "Сообщник"
+
+msgid "Henry arrived in America in 1931 and received protection from Alberto Clemente. He later works alongside Vito and Joe and joins the Falcone organization."
+msgstr "Генри прибыл в Америку в 1931 году и получил покровительство Альберто Клементе. Позднее он работает вместе с Вито и Джо и вступает в семью Фальконе."
+
+msgid "Alberto Clemente, Vito Scaletta, Joe Barbaro."
+msgstr "Альберто Клементе, Вито Скалетта, Джо Барбаро."
+
+msgid "Vinci family"
+msgstr "Семья Винчи"
+
+msgid "Vito's mentor"
+msgstr "Наставник Вито"
+
+msgid "A founding figure of the Vinci organization, Leo serves as Frank Vinci's adviser. He meets Vito in prison and becomes an influential figure in his life."
+msgstr "Один из основателей семьи Винчи, Лео служит советником Фрэнка Винчи. Он знакомится с Вито в тюрьме и становится влиятельной фигурой в его жизни."
+
+msgid "Frank Vinci, Vito Scaletta."
+msgstr "Фрэнк Винчи, Вито Скалетта."
+
+msgid "Underboss:"
+msgstr "Заместитель босса:"
+
+msgid "Formerly a member of the Moretti family, Carlo rose to power following the Vinci–Moretti conflict. His organization later recruits Vito and Joe."
+msgstr "Бывший член семьи Моретти, Карло пришёл к власти после конфликта между Винчи и Моретти. Позднее его организация принимает Вито и Джо."
+
+msgid "Eddie Scarpa, Vito Scaletta, Joe Barbaro."
+msgstr "Эдди Скарпа, Вито Скалетта, Джо Барбаро."
+
+msgid "Underboss"
+msgstr "Заместитель босса"
+
+msgid "Superior:"
+msgstr "Руководитель:"
+
+msgid "Location:"
+msgstr "Местонахождение:"
+
+msgid "The Maltese Falcon"
+msgstr "«Мальтийский сокол»"
+
+msgid "Eddie worked with Carlo during Prohibition. As a senior member of the Falcone family, he oversees criminal business and assigns jobs to Vito and Joe."
+msgstr "Эдди работал с Карло ещё во времена сухого закона. Будучи одним из руководителей семьи Фальконе, он контролирует преступный бизнес и поручает задания Вито и Джо."
+
+msgid "Carlo Falcone, Joe Barbaro, Vito Scaletta."
+msgstr "Карло Фальконе, Джо Барбаро, Вито Скалетта."
+
+msgid "Clemente family"
+msgstr "Семья Клементе"
+
+msgid "Rival crime boss"
+msgstr "Глава враждебной семьи"
+
+msgid "Clemente established himself in Empire Bay through the illegal liquor trade during Prohibition. His criminal organization is one of the city's three major Mafia families."
+msgstr "Клементе укрепил своё положение в Эмпайр-Бэй благодаря нелегальной торговле алкоголем во времена сухого закона. Его организация — одна из трёх крупнейших мафиозных семей города."
+
+msgid "Henry Tomasino, Luca Gurino."
+msgstr "Генри Томасино, Лука Гурино."
+
+msgid "Adviser:"
+msgstr "Советник:"
+
+msgid "Together with Leo Galante, Frank established the Vinci crime family. Their organization gained influence through its control of the Southport docks and criminal enterprises."
+msgstr "Вместе с Лео Галанте Фрэнк основал преступную семью Винчи. Их организация приобрела влияние благодаря контролю над доками Саутпорта и преступными предприятиями."
+
+msgid "Leo Galante, Derek Pappalardo."
+msgstr "Лео Галанте, Дерек Паппалардо."
+
+msgid "CASE FILE № 009"
+msgstr "ДЕЛО № 009"
+
+msgid "Full name:"
+msgstr "Полное имя:"
+
+msgid "Federico Pappalardo"
+msgstr "Федерико Паппалардо"
+
+msgid "Union leader"
+msgstr "Глава профсоюза"
+
+msgid "Southport docks"
+msgstr "Доки Саутпорта"
+
+msgid "A capo in the Vinci organization, Derek controls the local dockworkers' union. He previously employed Vito's father and later offers work to Vito himself."
+msgstr "Капо семьи Винчи, Дерек контролирует местный профсоюз портовых рабочих. Ранее у него работал отец Вито, а позднее он предлагает работу самому Вито."
+
+msgid "Frank Vinci, Steve Coyne."
+msgstr "Фрэнк Винчи, Стив Койн."
+
+msgid "FILE 009"
+msgstr "ДЕЛО 009"
+
+msgid "CASE FILE № 010"
+msgstr "ДЕЛО № 010"
+
+msgid "Stephen Coyne"
+msgstr "Стивен Койн"
+
+msgid "Enforcer"
+msgstr "Боевик"
+
+msgid "Steve became associated with Derek while serving time in prison. After his release, he continued working for Derek as an enforcer at the docks."
+msgstr "Стив познакомился с Дереком во время заключения. После освобождения он продолжил работать на Дерека в качестве боевика в доках."
+
+msgid "Derek Pappalardo."
+msgstr "Дерек Паппалардо."
+
+msgid "FILE 010"
+msgstr "ДЕЛО 010"
+
+msgid "CASE FILE № 011"
+msgstr "ДЕЛО № 011"
+
+msgid "Martin Santorelli"
+msgstr "Мартин Санторелли"
+
+msgid "Born:"
+msgstr "Год рождения:"
+
+msgid "Taxi driver"
+msgstr "Таксист"
+
+msgid "Joe's young associate"
+msgstr "Молодой сообщник Джо"
+
+msgid "● KNOWN ASSOCIATE"
+msgstr "● ИЗВЕСТНЫЙ СООБЩНИК"
+
+msgid "A young Empire Bay resident who admires Joe Barbaro and dreams of becoming a gangster. Marty performs errands for Joe and eventually becomes involved in more dangerous work."
+msgstr "Молодой житель Эмпайр-Бэй, восхищающийся Джо Барбаро и мечтающий стать гангстером. Марти выполняет поручения Джо и постепенно оказывается вовлечён в более опасные дела."
+
+msgid "Joe Barbaro, Vito Scaletta."
+msgstr "Джо Барбаро, Вито Скалетта."
+
+msgid "FILE 011"
+msgstr "ДЕЛО 011"
+
+msgid "CASE FILE № 012"
+msgstr "ДЕЛО № 012"
+
+msgid "Frankie"
+msgstr "Фрэнки"
+
+msgid "Bookkeeper"
+msgstr "Бухгалтер"
+
+msgid "Employer:"
+msgstr "Работодатель:"
+
+msgid "Trago Oil Co."
+msgstr "Trago Oil Co."
+
+msgid "Vito's older sister"
+msgstr "Старшая сестра Вито"
+
+msgid "Francesca supports her mother through her bookkeeping job. She has long tried to encourage Vito to abandon crime and pursue an honest life."
+msgstr "Франческа работает бухгалтером и помогает матери. Она давно пытается убедить Вито оставить преступную жизнь и начать зарабатывать честным путём."
+
+msgid "Family Connections"
+msgstr "Родственные связи"
+
+msgid "Vito, Maria and Antonio Scaletta."
+msgstr "Вито, Мария и Антонио Скалетта."
+
+msgid "FILE 012"
+msgstr "ДЕЛО 012"
+
+msgid "Character biography sources:"
+msgstr "Источники биографий персонажей:"
+
+msgid "Mafia II Family Album"
+msgstr "Семейный альбом Mafia II"
+
+msgid "Official Game Manual"
+msgstr "Официальное руководство игры"
+
+msgid "Character Archive"
+msgstr "Архив персонажей"
+
+msgid "The making of Empire Bay"
+msgstr "История создания Эмпайр-Бэй"
+
+msgid "The Long Road to Mafia II"
+msgstr "Долгий путь к Mafia II"
+
+msgid "The development of Mafia II began long before its release in August 2010. According to the development team's postmortem, work on the screenplay started in 2003, followed by pre-production in 2004."
+msgstr "Разработка Mafia II началась задолго до её выхода в августе 2010 года. Согласно итоговому отчёту команды разработчиков, работа над сценарием началась в 2003 году, а в 2004 году стартовал подготовительный этап."
+
+msgid "In 2005, the developers decided to target the next generation of consoles. The studio was acquired by 2K in 2008, and the project entered full production in 2009."
+msgstr "В 2005 году разработчики решили ориентироваться на консоли нового поколения. В 2008 году студию приобрела компания 2K, а в 2009 году проект перешёл в стадию полномасштабной разработки."
+
+msgid "Creating Empire Bay"
+msgstr "Создание Эмпайр-Бэй"
+
+msgid "The developers paid particular attention to the atmosphere of mid-century America. Architecture, interiors, vehicles and period music helped establish the identity of Empire Bay."
+msgstr "Особое внимание разработчики уделили атмосфере Америки середины XX века. Архитектура, интерьеры, автомобили и музыка той эпохи помогли сформировать неповторимый облик Эмпайр-Бэй."
+
+msgid "The technical team also developed systems that allowed players to move between streets and interiors with fewer interruptions, supporting the game's cinematic presentation."
+msgstr "Техническая команда также разработала системы, позволявшие игрокам перемещаться между улицами и интерьерами с меньшим количеством прерываний, что усиливало кинематографичность игры."
+
+msgid "A Cinematic Approach to Storytelling"
+msgstr "Кинематографический подход к повествованию"
+
+msgid "In a 2010 interview, producers Alex Cox and Jarek Kolar discussed the importance of believable character motivations and the gradual progression of Vito's criminal career."
+msgstr "В интервью 2010 года продюсеры Алекс Кокс и Ярек Колар рассказали о важности убедительной мотивации персонажей и постепенного развития криминальной карьеры Вито."
+
+msgid "Their ambition was to create an experience comparable to a gangster film, where the characters and their decisions formed the foundation of the narrative."
+msgstr "Они стремились создать произведение, сопоставимое с гангстерским фильмом, в котором персонажи и их решения лежат в основе повествования."
+
+msgid "Development sources:"
+msgstr "Источники о разработке:"
+
+msgid "2K Czech Interview (2010)"
+msgstr "Интервью 2K Czech (2010)"
+
+msgid "Mafia II Development Postmortem"
+msgstr "Разбор итогов разработки Mafia II"
+
+msgid "Behind the Scenes: The World of Mafia II"
+msgstr "За кулисами: мир Mafia II"
+
+msgid "My history with Mafia II goes all the way back to my childhood. It is my favorite video game of all time, and replaying it every December has become a personal tradition. I have completed the game at least fifteen times."
+msgstr "Моя история с Mafia II берёт начало ещё в детстве. Это моя любимая видеоигра всех времён, а возвращаться к ней каждый декабрь стало для меня настоящей традицией. Я прошёл её не менее пятнадцати раз."
+
+msgid "Mafia II is far from perfect. It has numerous bugs, technical issues, an often empty city, plenty of cut content, and limited open-world freedom. Yet its exceptionally well-written characters, powerful story and unforgettable atmosphere make it a game I always feel drawn back to."
+msgstr "Mafia II далека от совершенства. В ней немало багов и технических проблем, город зачастую кажется пустым, многое было вырезано, а свобода открытого мира ограничена. И всё же невероятно проработанные персонажи, сильнейшая история и незабываемая атмосфера вновь и вновь заставляют меня возвращаться в этот мир."
+
+msgid "The music, the snowy streets of Empire Bay, and the atmosphere of that era — to me, it is a true work of art in the video game industry."
+msgstr "Музыка, заснеженные улицы Эмпайр-Бэй, атмосфера той эпохи — для меня всё это настоящее произведение искусства в мире видеоигр."
+
+msgid "An entire page would not be enough to describe what this game means to me. Some experiences simply cannot be explained in words. Mafia II is a game you should play and experience for yourself."
+msgstr "Даже целой страницы не хватит, чтобы рассказать, что значит для меня эта игра. Есть вещи, которые просто невозможно передать словами. Mafia II — одна из тех игр, которые нужно пройти самому и прочувствовать."
+
+msgid "One of my favorite glitches involves a shop where you can fall through the map. I particularly enjoy using this glitch to accumulate driving distance in the DLC."
+msgstr "Один из моих любимых багов связан с магазином, в котором можно провалиться под карту. Особенно мне нравится использовать этот баг, чтобы набирать километраж в дополнении."
+
+msgid "The unexpected side of Empire Bay"
+msgstr "Неожиданная сторона Эмпайр-Бэй"
+
+msgid "My Contribution to the Mafia Community"
+msgstr "Мой вклад в сообщество Mafia"
+
+msgid "My passion for Mafia II extends beyond playing the game. I also created a Steam Community guide dedicated to the game's Playboy collectibles, which has received over 10,000 views."
+msgstr "Моя любовь к Mafia II не ограничивается самой игрой. Я также создал руководство в сообществе Steam, посвящённое коллекционным журналам Playboy, которое набрало более 10 000 просмотров."
+
+msgid "Although the guide was published for Mafia II: Definitive Edition, the featured collectibles also appear in the original game."
+msgstr "Хотя руководство было опубликовано для Mafia II: Definitive Edition, эти коллекционные предметы присутствуют и в оригинальной игре."
+
+msgid "18+ · External content contains nudity."
+msgstr "18+ · Материалы по внешней ссылке содержат обнажённые тела."
+
+msgid "View my Steam Community guide"
+msgstr "Посмотреть моё руководство в Steam"
+
+msgid "Empire Bay, remastered"
+msgstr "Эмпайр-Бэй в обновлённом облике"
+
+msgid "Mafia II: Definitive Edition is a remastered version of the original 2010 crime drama. Return to Empire Bay and experience the story of Vito Scaletta and Joe Barbaro with updated visuals, improved textures and the original downloadable content included."
+msgstr "Mafia II: Definitive Edition — ремастер оригинальной криминальной драмы 2010 года. Вернитесь в Эмпайр-Бэй и переживите историю Вито Скалетты и Джо Барбаро с обновлённой графикой, улучшенными текстурами и всеми оригинальными дополнениями."
+
+msgid "A member of the Clemente crime family, Henry introduces Vito and Joe to more serious criminal assignments. He later joins the Falcone organization."
+msgstr "Генри, член преступной семьи Клементе, знакомит Вито и Джо с более серьёзными криминальными поручениями. Позднее он присоединяется к организации Фальконе."
+
+msgid "Leo serves as an adviser to Frank Vinci. He meets Vito in prison and becomes an influential mentor, introducing him to the rules of organized crime."
+msgstr "Лео служит советником Фрэнка Винчи. Он знакомится с Вито в тюрьме и становится его влиятельным наставником, посвящая его в правила преступного мира."
+
+msgid "The leader of one of Empire Bay's three major crime families. His organization recruits Vito and Joe and becomes central to their criminal careers."
+msgstr "Глава одной из трёх крупнейших преступных семей Эмпайр-Бэй. Его организация принимает Вито и Джо в свои ряды и играет ключевую роль в их криминальной карьере."
+
+msgid "A senior member of the Falcone family, Eddie oversees criminal business and assigns jobs to Vito and Joe on behalf of Carlo Falcone's organization."
+msgstr "Высокопоставленный член семьи Фальконе. Эдди руководит криминальным бизнесом и поручает Вито и Джо задания от имени организации Карло Фальконе."
+
+msgid "The head of the Clemente crime family, one of the three major criminal organizations operating in Empire Bay. Vito and Joe initially work for his organization."
+msgstr "Глава семьи Клементе, одной из трёх крупнейших преступных организаций Эмпайр-Бэй. Вито и Джо поначалу работают на его организацию."
+
+msgid "The leader of the Vinci crime family and a longtime associate of Leo Galante. His organization holds considerable influence within Empire Bay."
+msgstr "Глава преступной семьи Винчи и давний соратник Лео Галанте. Его организация обладает значительным влиянием в Эмпайр-Бэй."
+
+msgid "A member of the Vinci organization, Derek controls operations at the docks. He previously employed Vito's father and later offers work to Vito himself."
+msgstr "Член организации Винчи, контролирующий работу доков. Ранее Дерек нанимал отца Вито, а позднее предлагает работу и самому Вито."
+
+msgid "Derek's trusted associate and enforcer. Steve assists him in running operations at the docks and carrying out assignments involving the local workers."
+msgstr "Доверенный соратник и силовой исполнитель Дерека. Стив помогает ему руководить работой доков и выполнять поручения, связанные с местными рабочими."
+
+msgid "Brother:"
+msgstr "Брат:"
+
+msgid "Vito's older sister, who cares deeply about her family. She disapproves of her brother's involvement in organized crime and encourages him to live honestly."
+msgstr "Старшая сестра Вито, которая очень дорожит своей семьёй. Она не одобряет связь брата с организованной преступностью и призывает его жить честно."
+
+msgid "Bringing Empire Bay to a new generation"
+msgstr "Эмпайр-Бэй для нового поколения"
+
+msgid "A Classic Returns"
+msgstr "Возвращение классики"
+
+msgid "On May 19, 2020, Mafia II: Definitive Edition was released as part of the Mafia: Trilogy collection. The remaster was developed by d3t in collaboration with 2K and Hangar 13."
+msgstr "19 мая 2020 года Mafia II: Definitive Edition вышла в составе сборника Mafia: Trilogy. Ремастер разработала студия d3t в сотрудничестве с 2K и Hangar 13."
+
+msgid "The project aimed to bring the original Mafia II to newer gaming platforms, including PlayStation 4 and Xbox One, while updating the PC version for more modern hardware."
+msgstr "Целью проекта был перенос оригинальной Mafia II на более новые игровые платформы, включая PlayStation 4 и Xbox One, а также обновление ПК-версии для современного оборудования."
+
+msgid "Remastered by Fans of the Original"
+msgstr "Ремастер от поклонников оригинала"
+
+msgid "The developers at d3t described themselves as fans of the original Mafia II. Their work focused on modernizing its presentation while preserving the identity of the original game and its recognizable characters."
+msgstr "Разработчики d3t называли себя поклонниками оригинальной Mafia II. Они стремились осовременить её визуальное оформление, сохранив самобытность игры и её узнаваемых персонажей."
+
+msgid "The team upgraded character models, facial animation and textures. Improvements were also made to shadows, reflections and post-processing effects."
+msgstr "Команда обновила модели персонажей, лицевую анимацию и текстуры. Также были улучшены тени, отражения и эффекты постобработки."
+
+msgid "The Complete Mafia II Experience"
+msgstr "Mafia II в полном объёме"
+
+msgid "Unlike Mafia: Definitive Edition, which was rebuilt from the ground up, Mafia II: Definitive Edition remained a remaster of the existing game."
+msgstr "В отличие от Mafia: Definitive Edition, созданной заново с нуля, Mafia II: Definitive Edition осталась ремастером существующей игры."
+
+msgid "The edition includes the original downloadable content: The Betrayal of Jimmy, Jimmy's Vendetta and Joe's Adventures."
+msgstr "Издание включает оригинальные дополнения: The Betrayal of Jimmy, Jimmy's Vendetta и Joe's Adventures."
+
+msgid "A Difficult Launch"
+msgstr "Непростой релиз"
+
+msgid "Despite its visual improvements, the remaster received criticism for technical problems and performance issues at launch. In May 2020, d3t publicly acknowledged player feedback and confirmed that the studio was working with 2K to continue supporting the game."
+msgstr "Несмотря на визуальные улучшения, ремастер подвергся критике за технические проблемы и низкую производительность на момент выхода. В мае 2020 года d3t публично отреагировала на отзывы игроков и подтвердила, что совместно с 2K продолжает поддержку игры."
+
+msgid "d3t — Official Development Overview"
+msgstr "d3t — официальный обзор разработки"
+
+msgid "d3t — Release Announcement"
+msgstr "d3t — объявление о выходе игры"
+
+msgid "2K — Mafia: Trilogy Announcement"
+msgstr "2K — анонс Mafia: Trilogy"
+
+msgid "Launch Issues and Developer Response"
+msgstr "Проблемы на релизе и реакция разработчиков"
+
+msgid "Mafia II: Definitive Edition is essentially the same game that I have loved since childhood. However, despite the visual improvements, I personally prefer the original 2010 version."
+msgstr "Mafia II: Definitive Edition — по сути, всё та же игра, которую я люблю с детства. Однако, несмотря на визуальные улучшения, лично я предпочитаю оригинал 2010 года."
+
+msgid "In my experience, the remaster feels less polished and suffers from more bugs than the original. The changes are not significant enough to make it my preferred way of experiencing Empire Bay."
+msgstr "По моим ощущениям, ремастер менее отполирован и содержит больше багов, чем оригинал. Изменения недостаточно существенны, чтобы я предпочёл возвращаться в Эмпайр-Бэй именно в этой версии."
+
+msgid "Nevertheless, I appreciate the purpose behind this edition: bringing Mafia II to newer consoles and allowing another generation of players to discover its incredible story."
+msgstr "Тем не менее я ценю саму идею этого издания: подарить Mafia II новую жизнь на современных консолях и позволить ещё одному поколению игроков открыть для себя её невероятную историю."
+
+msgid "Despite its technical shortcomings, I still completed Mafia II: Definitive Edition to 100%%. It remains the same beloved story, with the same unforgettable characters, music and atmosphere."
+msgstr "Несмотря на технические недостатки, я всё же прошёл Mafia II: Definitive Edition на все достижения. Ведь это всё та же любимая история, с теми же незабываемыми персонажами, музыкой и атмосферой."
+
+msgid "For my annual December playthrough, however, the original Mafia II will always remain my preferred choice."
+msgstr "Но для своего ежегодного декабрьского прохождения я всегда буду выбирать оригинальную Mafia II."
+
+msgid "A new edition, familiar problems. Even a remastered Empire Bay has its unexpected moments."
+msgstr "Новое издание, знакомые проблемы. Даже обновлённый Эмпайр-Бэй способен преподнести сюрпризы."
+
+msgid "Another Unexpected Moment"
+msgstr "Ещё один неожиданный момент"
+
+msgid "Sometimes the technical imperfections become memorable moments of their own."
+msgstr "Иногда технические несовершенства сами становятся незабываемыми моментами."
+
+msgid "Not everything went according to plan"
+msgstr "Не всё пошло по плану"
+
+msgid "The guide was originally published for Mafia II: Definitive Edition and documents the collectibles featured in the game. It is my personal contribution to the Mafia II fan community."
+msgstr "Руководство изначально было опубликовано для Mafia II: Definitive Edition и посвящено коллекционным предметам игры. Это мой личный вклад в сообщество поклонников Mafia II."
+
+msgid "Antagonist"
+msgstr "Антагонист"
+
+msgid "Empire Bay"
+msgstr "Эмпайр-Бэй"
+
+msgid "Young associate"
+msgstr "Молодой соратник"
+
+msgid "Empire Bay in Mafia II Definitive Edition"
+msgstr "Эмпайр-Бэй в Mafia II Definitive Edition"
+
+msgid "Mafia II Definitive Edition glitch"
+msgstr "Баг в Mafia II Definitive Edition"
+
+msgid "Another Mafia II Definitive Edition glitch"
+msgstr "Ещё один баг в Mafia II Definitive Edition"
+
+msgid "Mafia II: Definitive Edition Fan Website"
+msgstr "Фан-сайт Mafia II: Definitive Edition"
+
+msgid "Mafia III: Definitive Edition Fan Website"
+msgstr "Фан-сайт Mafia III: Definitive Edition"
+
+msgid "Mafia III: Definitive Edition"
+msgstr "Mafia III: Definitive Edition"
+
+msgid "2016 · Hangar 13 · Definitive Edition 2020"
+msgstr "2016 · Hangar 13 · Definitive Edition 2020"
+
+msgid "Mafia III"
+msgstr "Mafia III"
+
+msgid "New Bordeaux, 1968"
+msgstr "Нью-Бордо, 1968"
+
+msgid "Set in 1968, Mafia III follows Vietnam veteran Lincoln Clay in New Bordeaux, a fictional city inspired by New Orleans. After losing his adoptive family, Lincoln forms an alliance to dismantle the criminal empire of Sal Marcano."
+msgstr "Действие Mafia III разворачивается в 1968 году. Игра рассказывает о ветеране Вьетнамской войны Линкольне Клее в Нью-Бордо — вымышленном городе, вдохновлённом Новым Орлеаном. Потеряв приёмную семью, Линкольн создаёт союз, чтобы разрушить преступную империю Сэла Маркано."
+
+msgid "New Bordeaux · Classified Archives"
+msgstr "Нью-Бордо · Секретные архивы"
+
+msgid "Lincoln Clay"
+msgstr "Линкольн Клей"
+
+msgid "Background:"
+msgstr "Прошлое:"
+
+msgid "Vietnam veteran"
+msgstr "Ветеран Вьетнамской войны"
+
+msgid "Lincoln's crew"
+msgstr "Группировка Линкольна"
+
+msgid "Home:"
+msgstr "Место жительства:"
+
+msgid "New Bordeaux"
+msgstr "Нью-Бордо"
+
+msgid "An orphan and Vietnam veteran, Lincoln returns to New Bordeaux hoping to leave crime behind. After the betrayal of his adoptive family, he turns against the Marcano organization."
+msgstr "Сирота и ветеран Вьетнамской войны, Линкольн возвращается в Нью-Бордо в надежде оставить преступное прошлое позади. После предательства его приёмной семьи он выступает против организации Маркано."
+
+msgid "John Donovan, Father James."
+msgstr "Джон Донован, отец Джеймс."
+
+msgid "N.B. — ARCHIVE DIVISION"
+msgstr "Н.Б. — АРХИВНЫЙ ОТДЕЛ"
+
+msgid "Territory:"
+msgstr "Территория:"
+
+msgid "River Row"
+msgstr "Ривер-Роу"
+
+msgid "The protagonist of Mafia II returns as a mobster living in New Bordeaux. After falling out with the Marcano organization, he becomes one of Lincoln's three principal allies."
+msgstr "Главный герой Mafia II возвращается в роли мафиози, живущего в Нью-Бордо. После конфликта с организацией Маркано он становится одним из трёх главных союзников Линкольна."
+
+msgid "Lincoln Clay, Cassandra, Thomas Burke."
+msgstr "Линкольн Клей, Кассандра, Томас Бёрк."
+
+msgid "Cassandra"
+msgstr "Кассандра"
+
+msgid "Haitian Mob"
+msgstr "Гаитянская мафия"
+
+msgid "Delray Hollow"
+msgstr "Делрей-Холлоу"
+
+msgid "The leader of the Haitian Mob joins Lincoln in his campaign against Marcano. Her organization becomes part of the alliance seeking control of New Bordeaux."
+msgstr "Предводительница гаитянской мафии присоединяется к Линкольну в его борьбе против Маркано. Её организация становится частью союза, стремящегося взять под контроль Нью-Бордо."
+
+msgid "Lincoln Clay, Emmanuel Lazare."
+msgstr "Линкольн Клей, Эммануэль Лазар."
+
+msgid "Thomas Burke"
+msgstr "Томас Бёрк"
+
+msgid "Irish Mob"
+msgstr "Ирландская мафия"
+
+msgid "Pointe Verdun"
+msgstr "Пуэнт-Верден"
+
+msgid "The leader of the Irish Mob has his own reasons for opposing Marcano. He joins Lincoln's alliance and helps challenge the existing criminal order."
+msgstr "У главы ирландской мафии есть собственные причины выступать против Маркано. Он присоединяется к союзу Линкольна и помогает бросить вызов существующему преступному порядку."
+
+msgid "Lincoln Clay, Nicki Burke."
+msgstr "Линкольн Клей, Никки Бёрк."
+
+msgid "John Donovan"
+msgstr "Джон Донован"
+
+msgid "CIA operative"
+msgstr "Оперативник ЦРУ"
+
+msgid "Vietnam"
+msgstr "Вьетнам"
+
+msgid "Intelligence support"
+msgstr "Разведывательная поддержка"
+
+msgid "● INTELLIGENCE CONTACT"
+msgstr "● КОНТАКТ В РАЗВЕДКЕ"
+
+msgid "Lincoln's former CIA handler helps him investigate the Marcano organization. He gathers intelligence on its members and identifies potential allies."
+msgstr "Бывший куратор Линкольна в ЦРУ помогает ему расследовать деятельность организации Маркано. Он собирает сведения о её членах и выявляет потенциальных союзников."
+
+msgid "Lincoln Clay."
+msgstr "Линкольн Клей."
+
+msgid "Father James"
+msgstr "Отец Джеймс"
+
+msgid "Priest"
+msgstr "Священник"
+
+msgid "Mentor"
+msgstr "Наставник"
+
+msgid "Father James helps Lincoln recover after the betrayal of his family. He serves as a moral counterpoint to Lincoln's pursuit of revenge."
+msgstr "Отец Джеймс помогает Линкольну восстановиться после предательства его семьи. Он служит нравственным противовесом стремлению Линкольна к мести."
+
+msgid "Sal Marcano"
+msgstr "Сэл Маркано"
+
+msgid "Marcano crime family"
+msgstr "Преступная семья Маркано"
+
+msgid "Son:"
+msgstr "Сын:"
+
+msgid "Giorgi Marcano"
+msgstr "Джорджи Маркано"
+
+msgid "The head of the criminal organization dominating New Bordeaux. The betrayal of Lincoln's adoptive family sets the central conflict of the game in motion."
+msgstr "Глава преступной организации, господствующей в Нью-Бордо. Предательство приёмной семьи Линкольна становится отправной точкой главного конфликта игры."
+
+msgid "Giorgi Marcano, Marcano crime family."
+msgstr "Джорджи Маркано, преступная семья Маркано."
+
+msgid "The son of Sal Marcano and a member of his criminal organization. His involvement in the betrayal of Lincoln and his family makes him a central figure in the conflict."
+msgstr "Сын Сэла Маркано и член его преступной организации. Участие в предательстве Линкольна и его семьи делает его одной из центральных фигур конфликта."
+
+msgid "Sal Marcano."
+msgstr "Сэл Маркано."
+
+msgid "Marcano Criminal Network"
+msgstr "Преступная сеть Маркано"
+
+msgid "Leader:"
+msgstr "Лидер:"
+
+msgid "Structure:"
+msgstr "Структура:"
+
+msgid "Capos, lieutenants and racket bosses"
+msgstr "Капо, лейтенанты и руководители преступных предприятий"
+
+msgid "● ORGANIZED CRIME NETWORK"
+msgstr "● ОРГАНИЗОВАННАЯ ПРЕСТУПНАЯ СЕТЬ"
+
+msgid "Organization Overview"
+msgstr "Обзор организации"
+
+msgid "Beyond the central members of the Marcano family, a network of criminal bosses and their associates controls rackets across New Bordeaux. Lincoln's campaign involves disrupting these businesses, confronting their leaders and transferring territory to his allies."
+msgstr "Помимо ключевых членов семьи Маркано, сеть криминальных авторитетов и их сообщников контролирует преступные предприятия по всему Нью-Бордо. В ходе своей кампании Линкольн нарушает работу этих предприятий, противостоит их руководителям и передаёт территории союзникам."
+
+msgid "Selected Figures"
+msgstr "Отдельные участники"
+
+msgid "Lou Marcano, Olivia Marcano, Tommy Marcano, Tony Derazio, Frank Pagani and Ritchie Doucet."
+msgstr "Лу Маркано, Оливия Маркано, Томми Маркано, Тони Деразио, Фрэнк Пагани и Ричи Дусе."
+
+msgid "Character sources:"
+msgstr "Источники о персонажах:"
+
+msgid "Official Mafia Family Tree ↗"
+msgstr "Официальное генеалогическое древо Mafia ↗"
+
+msgid "In-game dossier transcripts ↗"
+msgstr "Тексты внутриигровых досье ↗"
+
+msgid "Plot overview ↗"
+msgstr "Обзор сюжета ↗"
+
+msgid "A different direction for the Mafia series"
+msgstr "Новое направление серии Mafia"
+
+msgid "A New Era"
+msgstr "Новая эпоха"
+
+msgid "Hangar 13 developed Mafia III for release on October 7, 2016, on PC, PlayStation 4 and Xbox One. The studio moved the series into 1968, choosing a setting inspired by New Orleans."
+msgstr "Студия Hangar 13 разработала Mafia III, вышедшую 7 октября 2016 года на ПК, PlayStation 4 и Xbox One. Студия перенесла действие серии в 1968 год, выбрав место действия, вдохновлённое Новым Орлеаном."
+
+msgid "Building New Bordeaux"
+msgstr "Создание Нью-Бордо"
+
+msgid "In a 2016 interview, the developers explained their intention to connect open-world activities with the narrative. The city's criminal hierarchy and its businesses became part of the player's progression through the story."
+msgstr "В интервью 2016 года разработчики рассказали о намерении связать занятия в открытом мире с повествованием. Преступная иерархия города и его предприятия стали частью продвижения игрока по сюжету."
+
+msgid "Technical Development"
+msgstr "Техническая разработка"
+
+msgid "At GDC 2018, Hangar 13 technical director Jan Kratochvil presented lessons from rebuilding the game's engine during development."
+msgstr "На GDC 2018 технический директор Hangar 13 Ян Кратохвил рассказал об опыте перестройки игрового движка в процессе разработки."
+
+msgid "Definitive Edition"
+msgstr "Definitive Edition"
+
+msgid "On May 19, 2020, Mafia III was reintroduced as part of Mafia: Trilogy, with its original bonus add-on content included."
+msgstr "19 мая 2020 года Mafia III была переиздана в составе Mafia: Trilogy со всеми оригинальными бонусными дополнениями."
+
+msgid "Hangar 13 Interview ↗"
+msgstr "Интервью Hangar 13 ↗"
+
+msgid "GDC 2018 Presentation ↗"
+msgstr "Презентация GDC 2018 ↗"
+
+msgid "2K — Mafia: Trilogy ↗"
+msgstr "2K — Mafia: Trilogy ↗"
+
+msgid "Original Release Announcement ↗"
+msgstr "Анонс оригинального релиза ↗"
+
+msgid "I really enjoy Mafia III. Its story is presented in a remarkably cinematic way, and New Bordeaux offers a large world to explore. However, the gameplay desperately needs more variety. Too often, it comes down to grinding, grinding, and more grinding."
+msgstr "Мне очень нравится Mafia III. Её история подана невероятно кинематографично, а Нью-Бордо предлагает огромный мир для исследования. Однако игровому процессу отчаянно не хватает разнообразия. Слишком часто всё сводится к гринду, гринду и ещё раз гринду."
+
+msgid "If you expect another masterpiece in the style of Mafia or Mafia II, you should be prepared for a very different kind of game. Personally, I prefer to approach Mafia III as a standalone experience rather than judge it by the standards of the earlier entries. That makes it much more enjoyable for me."
+msgstr "Если вы ожидаете очередной шедевр в духе Mafia или Mafia II, будьте готовы к совершенно другой игре. Лично я предпочитаю воспринимать Mafia III как самостоятельную игру, а не судить её по меркам предыдущих частей. Так она приносит мне гораздо больше удовольствия."
+
+msgid "At the time of writing, I have spent 146 hours playing Mafia III and completed it to 100%%. It certainly did not happen on my first attempt — probably my third. Once the game draws you in, it can be surprisingly difficult to put down."
+msgstr "На момент написания обзора я провёл в Mafia III 146 часов и прошёл её на все достижения. Получилось это точно не с первой попытки — наверное, с третьей. Когда игра затягивает, от неё бывает удивительно трудно оторваться."
+
+msgid "Unfortunately, there are plenty of bugs, from broken mirror reflections to extreme lighting glitches that can wash out the screen."
+msgstr "К сожалению, багов здесь хватает: от сломанных отражений в зеркалах до серьёзных проблем с освещением, способных засветить весь экран."
+
+msgid "I would recommend Mafia III to anyone who enjoys gradually taking control of an entire city and wants something more extensive than a seven-to-nine-hour story campaign."
+msgstr "Я бы рекомендовал Mafia III всем, кому нравится постепенно захватывать целый город и кто хочет чего-то более масштабного, чем сюжетная кампания на семь-девять часов."
+
+msgid "Even New Bordeaux has its share of unexpected technical problems."
+msgstr "Даже в Нью-Бордо случаются неожиданные технические проблемы."
+
+msgid "Mafia III glitch"
+msgstr "Баг в Mafia III"
+
+msgid "An unexpected moment in New Bordeaux"
+msgstr "Неожиданный момент в Нью-Бордо"
+
+msgid "Not everything in New Bordeaux works as intended."
+msgstr "Не всё в Нью-Бордо работает так, как задумано."
+
+msgid "Another Mafia III glitch"
+msgstr "Ещё один баг в Mafia III"
+
+msgid "The unpredictable side of Mafia III"
+msgstr "Непредсказуемая сторона Mafia III"
+
+msgid "Mafia: The Old Country"
+msgstr "Mafia: The Old Country"
+
+msgid "2025 · Hangar 13"
+msgstr "2025 · Hangar 13"
+
+msgid "Sicily, early 1900s"
+msgstr "Сицилия, начало 1900-х годов"
+
+msgid "Set in Sicily at the beginning of the twentieth century, Mafia: The Old Country explores the origins of organized crime through the story of Enzo Favara. Seeking a better life after years of hardship in the sulfur mines, Enzo becomes involved with the Torrisi crime family and enters a world governed by loyalty, tradition and violence."
+msgstr "Действие Mafia: The Old Country разворачивается на Сицилии в начале XX века. Игра исследует истоки организованной преступности через историю Энцо Фавары. В поисках лучшей жизни после долгих лет тяжёлого труда на серных шахтах Энцо связывается с преступной семьёй Торризи и попадает в мир, где правят верность, традиции и насилие."
+
+msgid "Valle Dorata · Classified Archives"
+msgstr "Валле-Дората · Секретные архивы"
+
+msgid "Enzo Favara"
+msgstr "Энцо Фавара"
+
+msgid "Having endured years of forced labor in the sulfur mines, Enzo finds an opportunity to escape his former life by entering the service of Don Torrisi."
+msgstr "После долгих лет принудительного труда на серных шахтах Энцо получает возможность оставить прежнюю жизнь, поступив на службу к дону Торризи."
+
+msgid "Cesare Massaro, Luca Trapani, Isabella Torrisi."
+msgstr "Чезаре Массаро, Лука Трапани, Изабелла Торризи."
+
+msgid "V.D. — ARCHIVE DIVISION"
+msgstr "В.Д. — АРХИВНЫЙ ОТДЕЛ"
+
+msgid "Cesare Massaro"
+msgstr "Чезаре Массаро"
+
+msgid "Uncle:"
+msgstr "Дядя:"
+
+msgid "Don Torrisi's nephew works alongside Enzo on assignments for the family. Their relationship becomes an important part of Enzo's journey through the Sicilian criminal underworld."
+msgstr "Племянник дона Торризи выполняет поручения семьи вместе с Энцо. Их отношения становятся важной частью пути Энцо в преступном мире Сицилии."
+
+msgid "Enzo Favara, Bernardo Torrisi, Luca Trapani."
+msgstr "Энцо Фавара, Бернардо Торризи, Лука Трапани."
+
+msgid "Isabella Torrisi"
+msgstr "Изабелла Торризи"
+
+msgid "Connection:"
+msgstr "Связь:"
+
+msgid "The daughter of Don Torrisi develops a romantic relationship with Enzo. Their feelings come into conflict with the expectations and traditions of her family."
+msgstr "Дочь дона Торризи вступает в романтические отношения с Энцо. Их чувства вступают в противоречие с ожиданиями и традициями её семьи."
+
+msgid "Bernardo Torrisi, Cesare Massaro."
+msgstr "Бернардо Торризи, Чезаре Массаро."
+
+msgid "Bernardo Torrisi"
+msgstr "Бернардо Торризи"
+
+msgid "Daughter:"
+msgstr "Дочь:"
+
+msgid "The head of the Torrisi crime family gives Enzo the opportunity to prove himself. His authority and expectations shape Enzo's position within the organization."
+msgstr "Глава преступной семьи Торризи даёт Энцо возможность проявить себя. Его авторитет и требования определяют положение Энцо в организации."
+
+msgid "Luca Trapani, Tino Russo, Niccolò Galante."
+msgstr "Лука Трапани, Тино Руссо, Никколо Галанте."
+
+msgid "Luca Trapani"
+msgstr "Лука Трапани"
+
+msgid "Wife:"
+msgstr "Жена:"
+
+msgid "A senior member of the Torrisi organization, Luca guides Enzo during his early assignments and introduces him to the responsibilities of serving the family."
+msgstr "Будучи одним из старших членов организации Торризи, Лука направляет Энцо во время первых поручений и знакомит его с обязанностями служения семье."
+
+msgid "Bernardo Torrisi, Enzo Favara, Cesare Massaro."
+msgstr "Бернардо Торризи, Энцо Фавара, Чезаре Массаро."
+
+msgid "Tino Russo"
+msgstr "Тино Руссо"
+
+msgid "An adviser to Don Torrisi, Tino remains suspicious of Enzo and questions his place within the family. He also assigns Enzo work on behalf of the organization."
+msgstr "Советник дона Торризи, Тино с подозрением относится к Энцо и сомневается в его месте в семье. Он также поручает Энцо задания от имени организации."
+
+msgid "Bernardo Torrisi, Luca Trapani."
+msgstr "Бернардо Торризи, Лука Трапани."
+
+msgid "Ruggero Spadaro"
+msgstr "Руджеро Спадаро"
+
+msgid "Region:"
+msgstr "Регион:"
+
+msgid "The leader of a rival criminal organization whose interests conflict with those of the Torrisi family. The relationship between these families contributes to the game's central conflict."
+msgstr "Глава конкурирующей преступной организации, интересы которой противоречат интересам семьи Торризи. Отношения между этими семьями становятся частью центрального конфликта игры."
+
+msgid "Known Connections"
+msgstr "Известные связи"
+
+msgid "Spadaro crime family, Bernardo Torrisi, Niccolò Galante."
+msgstr "Преступная семья Спадаро, Бернардо Торризи, Никколо Галанте."
+
+msgid "Grandfather:"
+msgstr "Дедушка:"
+
+msgid "A young Leo Galante becomes involved in assignments alongside Enzo and Cesare. His appearance connects this period of Sicilian organized crime with the events of later Mafia games."
+msgstr "Молодой Лео Галанте участвует в поручениях вместе с Энцо и Чезаре. Его появление связывает этот период истории сицилийской организованной преступности с событиями последующих игр Mafia."
+
+msgid "Franchise Connections"
+msgstr "Связи с другими играми серии"
+
+msgid "Mafia II and Mafia III."
+msgstr "Mafia II и Mafia III."
+
+msgid "Giuseppe Palminteri"
+msgstr "Джузеппе Пальминтери"
+
+msgid "Giuseppe becomes involved in a counterfeiting operation connected to the Torrisi and Galante families. Following his arrest, Enzo participates in an operation to free him."
+msgstr "Джузеппе участвует в операции по изготовлению фальшивых денег, связанной с семьями Торризи и Галанте. После его ареста Энцо участвует в операции по его освобождению."
+
+msgid "Mafia II."
+msgstr "Mafia II."
+
+msgid "Pasquale"
+msgstr "Паскуале"
+
+msgid "Speciality:"
+msgstr "Специализация:"
+
+msgid "Pasquale is a shopkeeper and mechanic encountered during Enzo's story. His shop also serves as a location for purchasing items and accessing car races in Free Ride mode."
+msgstr "Паскуале — торговец и механик, которого Энцо встречает по ходу сюжета. В его магазине также можно покупать предметы и получать доступ к автомобильным гонкам в режиме свободной езды."
+
+msgid "Enzo Favara."
+msgstr "Энцо Фавара."
+
+msgid "Character Archive ↗"
+msgstr "Архив персонажей ↗"
+
+msgid "Story and Character Overview ↗"
+msgstr "Обзор сюжета и персонажей ↗"
+
+msgid "Official Free Ride Patch Notes ↗"
+msgstr "Официальный список изменений Free Ride ↗"
+
+msgid "Returning to the roots of organized crime"
+msgstr "Возвращение к истокам организованной преступности"
+
+msgid "Back to Sicily"
+msgstr "Возвращение на Сицилию"
+
+msgid "Developed by Hangar 13 and published by 2K, Mafia: The Old Country was released on August 8, 2025, for PC, PlayStation 5 and Xbox Series X|S."
+msgstr "Разработанная Hangar 13 и изданная 2K, Mafia: The Old Country вышла 8 августа 2025 года на ПК, PlayStation 5 и Xbox Series X|S."
+
+msgid "Rather than continuing the American settings of the previous games, the studio chose to explore the origins of the Mafia through a story set in early twentieth-century Sicily."
+msgstr "Вместо продолжения американского антуража предыдущих игр студия решила исследовать истоки мафии через историю, разворачивающуюся на Сицилии в начале XX века."
+
+msgid "A Return to Linear Storytelling"
+msgstr "Возвращение к линейному повествованию"
+
+msgid "Unlike Mafia III, The Old Country was designed primarily as a linear, narrative-driven adventure. The campaign focuses on Enzo's personal journey rather than the conquest of an open-world city."
+msgstr "В отличие от Mafia III, The Old Country создавалась прежде всего как линейное сюжетное приключение. Кампания сосредоточена на личном пути Энцо, а не на захвате города с открытым миром."
+
+msgid "Connections to the Earlier Games"
+msgstr "Связи с предыдущими играми"
+
+msgid "Although the story takes place before the events of the original Mafia, the game features familiar characters at earlier stages of their lives. These include Leo Galante and Giuseppe Palminteri."
+msgstr "Хотя история разворачивается до событий оригинальной Mafia, в игре появляются знакомые персонажи на более ранних этапах их жизни. Среди них Лео Галанте и Джузеппе Пальминтери."
+
+msgid "Their appearances establish connections between the Sicilian setting and the criminal organizations encountered in the later games."
+msgstr "Их появление связывает сицилийский сеттинг с преступными организациями, встречающимися в последующих играх."
+
+msgid "Free Ride Update"
+msgstr "Обновление Free Ride"
+
+msgid "On November 20, 2025, Hangar 13 released the Free Ride update, introducing racing and combat challenges, additional items, a photo mode and new gameplay options."
+msgstr "20 ноября 2025 года Hangar 13 выпустила обновление Free Ride, добавившее гоночные и боевые испытания, дополнительные предметы, фоторежим и новые игровые возможности."
+
+msgid "The update expanded the activities available outside the main campaign without changing Enzo's original story."
+msgstr "Обновление расширило возможности за пределами основной кампании, не изменяя оригинальную историю Энцо."
+
+msgid "Man of Honor"
+msgstr "Man of Honor"
+
+msgid "Released on August 14, 2026, the Man of Honor expansion introduced two additional story chapters featuring Enzo Favara and Ennio Salieri, alongside new content for Free Ride mode."
+msgstr "Дополнение Man of Honor, вышедшее 14 августа 2026 года, добавило две сюжетные главы с Энцо Фаварой и Эннио Сальери, а также новый контент для режима свободной езды."
+
+msgid "The expansion explores an earlier period of Enzo's service to the Torrisi family and provides another connection to the original Mafia."
+msgstr "Дополнение рассказывает о более раннем периоде службы Энцо семье Торризи и создаёт ещё одну связь с оригинальной Mafia."
+
+msgid "2K — Official Release Announcement ↗"
+msgstr "2K — Официальный анонс выхода игры ↗"
+
+msgid "Hangar 13 — Free Ride Interview ↗"
+msgstr "Hangar 13 — Интервью о Free Ride ↗"
+
+msgid "2K — Free Ride FAQ ↗"
+msgstr "2K — Часто задаваемые вопросы о Free Ride ↗"
+
+msgid "2K — Man of Honor Announcements ↗"
+msgstr "2K — Анонсы Man of Honor ↗"
+
+msgid "Official Steam Announcements ↗"
+msgstr "Официальные объявления в Steam ↗"
+
+msgid "Of all the games in the Mafia series, The Old Country ranks last for me. Its visuals are undeniably beautiful, but unfortunately, that is where most of my praise ends."
+msgstr "Из всех игр серии Mafia для меня The Old Country занимает последнее место. Визуально она, безусловно, прекрасна, но, к сожалению, на этом почти все мои похвалы заканчиваются."
+
+msgid "I found the story predictable, unremarkable and far too short. The Man of Honor expansion did little to change my opinion. It felt extremely brief and offered nothing particularly meaningful to me."
+msgstr "Сюжет показался мне предсказуемым, ничем не примечательным и слишком коротким. Дополнение Man of Honor практически не изменило моего мнения. Оно оказалось крайне коротким и не предложило мне ничего по-настоящему значимого."
+
+msgid "Optimization was another major disappointment. Even when playing on high-end computers at gaming clubs, I experienced severe performance issues while simply traveling between locations. What made this especially frustrating was that a considerable amount of time had already passed since release."
+msgstr "Оптимизация стала ещё одним большим разочарованием. Даже играя на мощных компьютерах в игровых клубах, я сталкивался с серьёзными проблемами производительности при обычном перемещении между локациями. Особенно огорчало то, что с момента выхода игры уже прошло немало времени."
+
+msgid "The main reason I would recommend experiencing The Old Country is to learn more about the earlier lives of certain characters from the previous games. For longtime fans of the franchise, these connections may be worth exploring."
+msgstr "Главная причина, по которой я рекомендовал бы ознакомиться с The Old Country, — возможность узнать больше о ранних годах жизни некоторых персонажей предыдущих игр. Давним поклонникам серии эти связи могут быть интересны."
+
+msgid "However, I would not recommend approaching it with particularly high expectations. Despite its beautiful presentation, I found the overall experience genuinely boring and ultimately disappointing."
+msgstr "Однако я бы не рекомендовал возлагать на игру особенно большие надежды. Несмотря на красивую картинку, в целом игра показалась мне по-настоящему скучной и в итоге разочаровала."
+
+msgid "Even the beautiful landscapes of Sicily cannot escape the occasional technical glitch."
+msgstr "Даже прекрасные пейзажи Сицилии не застрахованы от случайных технических сбоев."
+
+msgid "The unexpected side of Valle Dorata"
+msgstr "Неожиданная сторона Валле-Дораты"
+
+msgid "Sicily"
+msgstr "Сицилия"
+
+msgid "Sulfur mine worker"
+msgstr "Работник серной шахты"
+
+msgid "Torrisi family"
+msgstr "Семья Торризи"
+
+msgid "Valentina Trapani"
+msgstr "Валентина Трапани"
+
+msgid "Enzo's mentor"
+msgstr "Наставник Энцо"
+
+msgid "Agostino Russo"
+msgstr "Агостино Руссо"
+
+msgid "Spadaro family"
+msgstr "Семья Спадаро"
+
+msgid "Valle Dorata"
+msgstr "Валле-Дората"
+
+msgid "Leone Galante"
+msgstr "Леоне Галанте"
+
+msgid "Galante family"
+msgstr "Семья Галанте"
+
+msgid "Niccolò Galante"
+msgstr "Никколо Галанте"
+
+msgid "Counterfeiter"
+msgstr "Фальшивомонетчик"
+
+msgid "Shopkeeper"
+msgstr "Торговец"
+
+msgid "Mechanics"
+msgstr "Механика"
+
+msgid "Mafia: The Old Country Fan Website"
+msgstr "Фан-сайт Mafia: The Old Country"
+
+msgid "Mafia The Old Country"
+msgstr "Mafia: The Old Country"
+
+msgid "Mafia The Old Country glitch"
+msgstr "Баг в Mafia: The Old Country"
+
+msgid "Welcome back to the Mafia community."
+msgstr "С возвращением в сообщество Mafia."
+
+msgid "Don't have an account?"
+msgstr "Нет аккаунта?"
+
+msgid "Email"
+msgstr "Электронная почта"
+
+msgid "My Account"
+msgstr "Мой аккаунт"
+
+msgid "Sign Out"
+msgstr "Выйти"
+
+msgid "Verify Your Email"
+msgstr "Подтвердите электронную почту"
+
+msgid "We have sent you a confirmation email. Follow the link in your email to activate your account."
+msgstr "Мы отправили вам письмо с подтверждением. Перейдите по ссылке в письме, чтобы активировать аккаунт."
+
+msgid "Can't find the email? Please check your spam folder."
+msgstr "Не нашли письмо? Проверьте папку «Спам»."
+
+msgid "Confirm Your Email"
+msgstr "Подтверждение электронной почты"
+
+msgid "Confirm your email address to complete your registration."
+msgstr "Подтвердите адрес электронной почты, чтобы завершить регистрацию."
+
+msgid "Confirm Email"
+msgstr "Подтвердить почту"
+
+msgid "Invalid Link"
+msgstr "Недействительная ссылка"
+
+msgid "This confirmation link is invalid or has expired."
+msgstr "Ссылка подтверждения недействительна или срок её действия истёк."
+
+msgid "Notification"
+msgstr "Уведомление"
+
+msgid "Error"
+msgstr "Ошибка"
+
+msgid "Community rating"
+msgstr "Оценка игроков"
+
+msgid "Your rating"
+msgstr "Ваша оценка"
+
+msgid "Rate"
+msgstr "Оценить"
+
+msgid "Rate this game"
+msgstr "Оцените игру"
+
+msgid "votes"
+msgstr "голосов"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Could not save rating"
+msgstr "Не удалось сохранить оценку"
+
+
+# Comments
+
+msgid "Discussion"
+msgstr "Обсуждение"
+
+msgid "Share your thoughts about the game"
+msgstr "Поделитесь своим мнением об игре"
+
+msgid "Comments"
+msgstr "Комментарии"
+
+msgid "Leave a comment..."
+msgstr "Оставьте комментарий..."
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Post comment"
+msgstr "Опубликовать"
+
+msgid "Reply"
+msgstr "Ответить"
+
+msgid "Edit"
+msgstr "Редактировать"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "No comments yet."
+msgstr "Пока нет комментариев."
+
+msgid "Write a reply..."
+msgstr "Напишите ответ..."
+
+msgid "Post reply"
+msgstr "Отправить ответ"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Could not post comment."
+msgstr "Не удалось опубликовать комментарий."
+
+msgid "Could not post reply."
+msgstr "Не удалось отправить ответ."
+
+msgid "Could not delete comment."
+msgstr "Не удалось удалить комментарий."
+
+msgid "Could not edit comment."
+msgstr "Не удалось отредактировать комментарий."
+
+msgid "Delete this comment and all its replies?"
+msgstr "Удалить этот комментарий и все ответы на него?"
+
+msgid "Delete this comment?"
+msgstr "Удалить этот комментарий?"
+
+msgid "<a href=\"%(login_url)s\">Sign in</a> to leave a comment."
+msgstr "<a href=\"%(login_url)s\">Войдите</a>, чтобы оставить комментарий."

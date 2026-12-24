@@ -1,0 +1,90 @@
+{% extends 'pages/base.html' %}
+{% load static i18n %}
+
+{% block title %}
+    {% translate "Mafia Series Fan Website" %}
+{% endblock %}
+
+{% block body_class %}home-page{% endblock %}
+
+{% block back_link %}{% endblock %}
+
+{% block content %}
+
+{# Welcome section / Приветствие #}
+<h1>{% translate "Welcome to the World of Mafia" %}</h1>
+
+<p>
+    {% translate "An unofficial fan website dedicated to the legendary Mafia game series." %}
+</p>
+
+{# Game navigation / Навигация по играм #}
+<div class="posters">
+    <a href="{% url 'mafia' %}">
+        <img src="{% static 'pages/images/Mafia.jpg' %}"
+             alt="Mafia: The City of Lost Heaven">
+    </a>
+
+    <a href="{% url 'mafia_de' %}">
+        <img src="{% static 'pages/images/Mafia DE.jpg' %}"
+             alt="Mafia: Definitive Edition">
+    </a>
+
+    <a href="{% url 'mafia_ii' %}">
+        <img src="{% static 'pages/images/Mafia II Classic.jpg' %}"
+             alt="Mafia II Classic">
+    </a>
+
+    <a href="{% url 'mafia_ii_de' %}">
+        <img src="{% static 'pages/images/Mafia II DE.jpg' %}"
+             alt="Mafia II: Definitive Edition">
+    </a>
+
+    <a href="{% url 'mafia_iii' %}">
+        <img src="{% static 'pages/images/Mafia III.jpg' %}"
+             alt="Mafia III">
+    </a>
+
+    <a href="{% url 'mafia_toc' %}">
+        <img src="{% static 'pages/images/Mafia TOC.jpg' %}"
+             alt="Mafia: The Old Country">
+    </a>
+</div>
+
+{# About the franchise / О серии игр #}
+<section class="about">
+    <div class="ornament">◆</div>
+
+    <h2>{% translate "About the Mafia Series" %}</h2>
+
+    <p>
+        {% blocktranslate trimmed %}
+            Mafia is an acclaimed series of action-adventure video games
+            that immerses players in the world of organized crime,
+            exploring stories of loyalty, ambition, betrayal, and power
+            across different historical eras.
+        {% endblocktranslate %}
+    </p>
+
+    <p>
+        {% blocktranslate trimmed %}
+            The franchise began in 2002 with Mafia: The City of Lost Heaven,
+            developed by the Czech studio Illusion Softworks.
+            Over the years, the series has evolved through the work of
+            2K Czech and Hangar 13, earning recognition for its cinematic
+            storytelling, unforgettable characters, and richly detailed
+            historical settings.
+        {% endblocktranslate %}
+    </p>
+
+    <a class="wiki-link"
+       href="https://en.wikipedia.org/wiki/Mafia_(series)"
+       target="_blank"
+       rel="noopener noreferrer">
+        {% translate "Learn more about the Mafia series" %} ↗
+    </a>
+
+    <div class="ornament">◆</div>
+</section>
+
+{% endblock %}

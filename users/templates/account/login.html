@@ -1,0 +1,70 @@
+{% extends 'pages/base.html' %}
+{% load static i18n %}
+
+{% block title %}{% translate "Sign In" %}{% endblock %}
+
+{% block content %}
+
+<main class="auth-page">
+
+    <div class="auth-container">
+
+        <h1>{% translate "Sign In" %}</h1>
+
+        <p class="auth-subtitle">
+            {% translate "Welcome back to the Mafia community." %}
+        </p>
+
+        {# Login form / Форма входа #}
+        <form method="post"
+              action="{% url 'account_login' %}"
+              class="auth-form">
+
+            {% csrf_token %}
+
+            {{ form.non_field_errors }}
+
+            {% for field in form %}
+                <div class="auth-field">
+
+                    {{ field.label_tag }}
+
+                    <div class="password-wrapper">
+                        {{ field }}
+
+                        {% if field.name == 'password' %}
+                            {% include 'account/password_toggle.html' %}
+                        {% endif %}
+                    </div>
+
+                    {{ field.errors }}
+
+                </div>
+            {% endfor %}
+
+            <input type="hidden" name="next" value="{{ next }}">
+
+            <button type="submit" class="auth-submit">
+                {% translate "Sign In" %}
+            </button>
+
+        </form>
+
+        <div class="auth-divider"></div>
+
+        {# Registration link / Ссылка на регистрацию #}
+        <p class="auth-bottom">
+            {% translate "Don't have an account?" %}
+
+            <a href="{% url 'account_signup' %}">
+                {% translate "Create an Account" %}
+            </a>
+        </p>
+
+    </div>
+
+</main>
+
+<script src="{% static 'pages/js/password.js' %}" defer></script>
+
+{% endblock %}
