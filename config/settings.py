@@ -17,7 +17,19 @@ SECRET_KEY = os.environ['SECRET_KEY']
 
 DEBUG = os.getenv('DEBUG', 'False') == 'True'
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = os.getenv(
+    'ALLOWED_HOSTS', 'localhost,127.0.0.1'
+).split(',')
+
+CSRF_TRUSTED_ORIGINS = [
+    origin.strip()
+    for origin in os.getenv('CSRF_TRUSTED_ORIGINS', '').split(',')
+    if origin.strip()
+]
+
+# Secure cookies in production / Защищённые cookies на сервере
+SESSION_COOKIE_SECURE = not DEBUG
+CSRF_COOKIE_SECURE = not DEBUG
 
 
 # Installed applications / Установленные приложения
@@ -43,6 +55,7 @@ INSTALLED_APPS = [
 # Request processing / Обработка запросов
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
+    'whitenoise.middleware.WhiteNoiseMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'config.middleware.DefaultEnglishLocaleMiddleware',
     'django.middleware.common.CommonMiddleware',
@@ -52,7 +65,6 @@ MIDDLEWARE = [
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
-
 
 # URL configuration / Маршрутизация
 ROOT_URLCONF = 'config.urls'
@@ -135,7 +147,11 @@ USE_TZ = True
 
 
 # Static files / Статические файлы
-STATIC_URL = 'static/'
+STATIC_URL = '/static/'
+
+# Collect static files in one directory
+# Собираем статические файлы в одну папку
+STATIC_ROOT = BASE_DIR / 'staticfiles'
 
 
 # Default primary key / Тип первичного ключа
@@ -178,8 +194,19 @@ ACCOUNT_UNIQUE_EMAIL = True
 ACCOUNT_EMAIL_VERIFICATION = 'mandatory'
 
 
-# Development email settings
-# Настройки отправки писем при разработке
-EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
+# Email settings / Настройки электронной почты
+EMAIL_BACKEND = os.getenv(
+    'EMAIL_BACKEND',
+    'django.core.mail.backends.console.EmailBackend'
+)
 
-DEFAULT_FROM_EMAIL = 'noreply@example.com'
+EMAIL_HOST = os.getenv('EMAIL_HOST', '')
+EMAIL_PORT = int(os.getenv('EMAIL_PORT', '587'))
+EMAIL_HOST_USER = os.getenv('EMAIL_HOST_USER', '')
+EMAIL_HOST_PASSWORD = os.getenv('EMAIL_HOST_PASSWORD', '')
+EMAIL_USE_TLS = os.getenv('EMAIL_USE_TLS', 'True') == 'True'
+
+DEFAULT_FROM_EMAIL = os.getenv(
+    'DEFAULT_FROM_EMAIL',
+    'noreply@example.com'
+)
