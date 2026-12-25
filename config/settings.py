@@ -191,7 +191,7 @@ ACCOUNT_SIGNUP_FIELDS = [
 
 ACCOUNT_UNIQUE_EMAIL = True
 
-ACCOUNT_EMAIL_VERIFICATION = 'mandatory'
+ACCOUNT_EMAIL_VERIFICATION = 'none'
 
 
 # Email settings / Настройки электронной почты
